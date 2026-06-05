@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luz y Arte Bernal · Revisión v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FBF5EA;--ink:#2A2420;--coral:#E0603A;--teal:#2F7D6E;--mustard:#D89A30;--lilac:#7C6BB0;--line:#E6DAC6;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.55;padding:0 0 80px}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+header{background:linear-gradient(120deg,#2F7D6E 0%,#D89A30 50%,#E0603A 100%);color:#FBF5EA;padding:54px 0 46px}
+.vtag{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.5);padding:4px 14px;border-radius:30px;font-weight:700;font-size:13px;letter-spacing:.5px;margin-bottom:16px}
+.brushrow{display:flex;gap:7px;margin-bottom:20px} .brushrow span{height:9px;border-radius:9px}
+h1{font-family:'Fraunces',serif;font-weight:900;font-size:42px;line-height:1.05;letter-spacing:-.5px}
+.sub{font-size:18px;opacity:.95;margin-top:10px;max-width:620px}
+.meta{font-size:14px;opacity:.85;margin-top:14px}
+section{margin-top:44px}
+h2{font-family:'Fraunces',serif;font-weight:600;font-size:27px;margin-bottom:6px;display:flex;align-items:center;gap:11px}
+h2 .dot{width:13px;height:13px;border-radius:50%;display:inline-block}
+.lead{color:#6b6258;font-size:15px;margin-bottom:20px;max-width:680px}
+.changes{background:#fff;border:1px solid var(--line);border-left:6px solid var(--teal);border-radius:14px;padding:22px 26px}
+.changes ul{list-style:none} .changes li{padding:9px 0 9px 30px;position:relative;border-bottom:1px dashed var(--line);font-size:15px}
+.changes li:last-child{border-bottom:none}
+.changes li::before{content:"✓";position:absolute;left:0;top:9px;color:var(--teal);font-weight:900}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.card .big{font-family:'Fraunces',serif;font-size:34px;font-weight:900;line-height:1}
+.card .lab{font-size:13px;color:#7a7167;margin-top:7px;text-transform:uppercase;letter-spacing:.5px}
+.c1 .big{color:var(--coral)} .c2 .big{color:var(--teal)} .c3 .big{color:var(--mustard)} .c4 .big{color:var(--lilac)}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:14.5px}
+th,td{text-align:left;padding:11px 16px;border-bottom:1px solid var(--line)}
+th{background:#F3E9D6;font-weight:700;font-size:12.5px;text-transform:uppercase;letter-spacing:.6px;color:#6b6258}
+tr:last-child td{border-bottom:none}
+td.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--teal)}
+td.fam{color:#8a8175;font-size:13px}
+.pend{color:var(--coral);font-style:italic;font-weight:500}
+.scroll{max-height:520px;overflow:auto;border-radius:16px;border:1px solid var(--line)} .scroll table{border:none;border-radius:0}
+.barrow{display:grid;grid-template-columns:96px 1fr 96px;align-items:center;gap:12px;margin-bottom:7px}
+.blab{font-size:13px;color:#6b6258} .bval{font-size:13px;text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.btrack{background:#EFE3CE;border-radius:7px;height:15px;overflow:hidden}
+.bfill{display:block;height:100%;background:linear-gradient(90deg,#2F7D6E,#D89A30);border-radius:7px}
+.tipos{display:flex;gap:12px;flex-wrap:wrap}
+.tipo{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 20px;flex:1;min-width:130px}
+.tipo span{display:block;font-size:13px;color:#7a7167;text-transform:uppercase;letter-spacing:.5px}
+.tipo b{font-family:'Fraunces',serif;font-size:23px;color:var(--teal)}
+.consider{background:#FDF1E6;border:1px solid #F0D9B8;border-radius:14px;padding:20px 24px}
+.consider h4{font-family:'Fraunces',serif;font-size:18px;margin-bottom:8px;color:#B8531F}
+.consider p{font-size:14.5px;color:#6b6258;margin-top:6px}
+.flag{background:#FFF6EC;border:1px solid #F0D9B8;border-left:5px solid var(--coral);border-radius:12px;padding:14px 20px;margin-bottom:12px}
+.flag h4{font-size:14.5px;font-weight:700;color:#B8531F} .flag p{font-size:13.5px;color:#6b6258}
+.note{background:#EEF4F2;border-radius:14px;padding:22px 24px;margin-top:40px;font-size:14.5px;color:#3f5a53} .note b{color:#205448}
+footer{text-align:center;margin-top:50px;font-size:13px;color:#a59c8f}
+@media print{header{-webkit-print-color-adjust:exact;print-color-adjust:exact} .scroll{max-height:none}}
+</style></head><body>
+<header><div class="wrap">
+<span class="vtag">VERSIÓN 2 · con correcciones de Tati</span>
+<div class="brushrow"><span style="width:54px;background:#FBE4C4"></span><span style="width:30px;background:#F6C28A"></span><span style="width:40px;background:#9FD3C7"></span><span style="width:22px;background:#C9BCE6"></span></div>
+<h1>Luz y Arte Bernal</h1>
+<p class="sub">Base de alumnos y pagos — revisada y corregida, lista para subir a Odoo.</p>
+<p class="meta">64 alumnos activos · ingresos $40,359.10 · datos al 3 de junio de 2026</p>
+</div></header>
+<div class="wrap">
+
+<section>
+<h2><span class="dot" style="background:var(--teal)"></span>Cambios aplicados en esta versión</h2>
+<p class="lead">Estas son las correcciones que pediste con Tati. Verifica que cada una quedó bien.</p>
+<div class="changes"><ul><li><b>Amelia Moncayo</b> ahora aparece como inactiva (ya no es alumna).</li><li><b>Gabriel (Gabo) Vergara</b> y <b>Gabriel Vergara</b> unificados en un solo alumno.</li><li><b>Isi → Isidro Paz y Miño</b> ($65), separado de su mamá <b>Sylvia Gómez</b> ($40), que también es alumna. Se eliminó el grupo provisional.</li><li><b>Karen Urbina</b> ($90) separada de su hermana <b>Mía Urbina</b> ($90).</li><li><b>Martina Carpio</b> ($60) separada de su hermana <b>Sofía Carpio</b> ($55).</li><li><b>Vicky</b> (sin apellido) marcada inactiva — viene por horas, sin ficha de inscripción.</li><li><b>Emilia y Abigail Carillo</b>: corregido a $55 cada una (antes $50).</li><li>Eliminado el pago de <b>$30 de julio</b> que estaba mal cargado. No hay pagos de julio.</li></ul></div>
+</section>
+
+<section>
+<h2><span class="dot" style="background:var(--coral)"></span>Resumen general</h2>
+<div class="cards">
+<div class="card c1"><div class="big">64</div><div class="lab">Alumnos activos</div></div>
+<div class="card c2"><div class="big">60</div><div class="lab">Históricos / ya no asisten</div></div>
+<div class="card c3"><div class="big">113</div><div class="lab">Representantes</div></div>
+<div class="card c4"><div class="big">$40,359.10</div><div class="lab">Ingresos registrados</div></div>
+</div>
+</section>
+
+<section>
+<h2><span class="dot" style="background:var(--teal)"></span>Mensualidades por alumno activo</h2>
+<p class="lead">Cuota de cada alumno activo. Las marcadas "por confirmar" no tenían valor claro en el archivo — dime cuáles son y cuánto.</p>
+<div class="scroll"><table><thead><tr><th>Alumno</th><th style="text-align:right">Cuota mensual</th><th>Familia</th></tr></thead><tbody><tr><td>Aarón Caiza</td><td class='num'>$35.00</td><td class='fam'>—</td></tr><tr><td>Abigail Carillo</td><td class='num'>$55.00</td><td class='fam'>Familia Carillo</td></tr><tr><td>Amelia Vargas</td><td class='num'>$60.00</td><td class='fam'>—</td></tr><tr><td>Amira Valencia</td><td class='num'>$30.00</td><td class='fam'>Familia Valencia</td></tr><tr><td>Ana Camila Lucero</td><td class='num'>$35.00</td><td class='fam'>—</td></tr><tr><td>Analy Tapia</td><td class='num'>$35.00</td><td class='fam'>Familia Tapia</td></tr><tr><td>Anita Paula Cevallos</td><td class='num'>$65.00</td><td class='fam'>—</td></tr><tr><td>Anto Guanoluisa</td><td class='num'>$60.00</td><td class='fam'>—</td></tr><tr><td>Ariana Rojas</td><td class='num'>$60.00</td><td class='fam'>—</td></tr><tr><td>Bianca Nazati</td><td class='num'>$75.00</td><td class='fam'>—</td></tr><tr><td>Camila Cela</td><td class='num'>$35.00</td><td class='fam'>—</td></tr><tr><td>Carla Ramírez</td><td class='num'>$35.00</td><td class='fam'>—</td></tr><tr><td>Carol Jurado</td><td class='num'>$30.00</td><td class='fam'>—</td></tr><tr><td>Danna Chirino</td><td class='num'>$50.00</td><td class='fam'>—</td></tr><tr><td>Danna Moreira</td><td class='num'>$30.00</td><td class='fam'>—</td></tr><tr><td>Dominic Machado</td><td class='num'>$60.00</td><td class='fam'>—</td></tr><tr><td>Eduarda Jaramillo</td><td class='num'>$55.00</td><td class='fam'>—</td></tr><tr><td>Emilia Carillo</td><td class='num'>$55.00</td><td class='fam'>Familia Carillo</td></tr><tr><td>Emilia Gavilánez</td><td class='num'>$75.00</td><td class='fam'>—</td></tr><tr><td>Estefy Jurado</td><td class='num'>$35.00</td><td class='fam'>—</td></tr><tr><td>Fiorella Acosta</td><td class='num'>$50.00</td><td class='fam'>—</td></tr><tr><td>Fiorella Martínez</td><td class='num'>$50.00</td><td class='fam'>—</td></tr><tr><td>Gabriel Vergara</td><td class='num'>$65.00</td><td class='fam'>—</td></tr><tr><td>Iaan Erique</td><td class='num'>$35.00</td><td class='fam'>—</td></tr><tr><td>Isa Valdiviezo</td><td class='num'>$65.00</td><td class='fam'>—</td></tr><tr><td>Isaac Chiriboga</td><td class='num'>$30.00</td><td class='fam'>—</td></tr><tr><td>Isidro Paz y Miño</td><td class='num'>$65.00</td><td class='fam'>Familia Paz y Miño</td></tr><tr><td>Isma Gauaña</td><td class='num'>$65.00</td><td class='fam'>Familia Gauaña</td></tr><tr><td>Joaquín Lara</td><td class='num'>$65.00</td><td class='fam'>—</td></tr><tr><td>Juan Pablo Orbe</td><td class='num'>$100.00</td><td class='fam'>—</td></tr><tr><td>Juli Albuja</td><td class='num'>$55.00</td><td class='fam'>—</td></tr><tr><td>Julia Correa</td><td class='num'>$65.00</td><td class='fam'>—</td></tr><tr><td>Karen Urbina</td><td class='num'>$90.00</td><td class='fam'>Familia Urbina</td></tr><tr><td>Katerina Minin</td><td class='num'>$60.00</td><td class='fam'>—</td></tr><tr><td>Laila Salazar</td><td class='num'>$60.00</td><td class='fam'>—</td></tr><tr><td>Leah Segovia</td><td class='num'>$50.00</td><td class='fam'>—</td></tr><tr><td>Leo Valencia</td><td class='num'>$30.00</td><td class='fam'>Familia Valencia</td></tr><tr><td>Liam Cadena</td><td class='num'>$65.00</td><td class='fam'>—</td></tr><tr><td>Luci Tapia</td><td class='num'>$35.00</td><td class='fam'>Familia Tapia</td></tr><tr><td>Luciana Molina</td><td class='num'>$60.00</td><td class='fam'>—</td></tr><tr><td>Lía Gallardo</td><td class='num'>$60.00</td><td class='fam'>—</td></tr><tr><td>Martina Carpio</td><td class='num'>$60.00</td><td class='fam'>Familia Carpio</td></tr><tr><td>Martín Cela</td><td class='num'>$35.00</td><td class='fam'>—</td></tr><tr><td>Martín Terán</td><td class='num'>$100.00</td><td class='fam'>—</td></tr><tr><td>María Paz Carrera</td><td class='num'>$35.00</td><td class='fam'>—</td></tr><tr><td>María Paz Espinoza</td><td class='num'>$35.00</td><td class='fam'>—</td></tr><tr><td>Maylen Cevallos</td><td class='num'>$65.00</td><td class='fam'>—</td></tr><tr><td>Mayté Vallejo</td><td class='num'>$35.00</td><td class='fam'>—</td></tr><tr><td>Mila Fernández</td><td class='num'>$60.00</td><td class='fam'>—</td></tr><tr><td>Mía Urbina</td><td class='num'>$90.00</td><td class='fam'>Familia Urbina</td></tr><tr><td>Olivia Santana</td><td class='num'>$35.00</td><td class='fam'>—</td></tr><tr><td>Sami Gauaña</td><td class='num'>$65.00</td><td class='fam'>Familia Gauaña</td></tr><tr><td>Samir Patel</td><td class='num'>$65.00</td><td class='fam'>—</td></tr><tr><td>Sebas Tobar</td><td class='num'>$55.00</td><td class='fam'>—</td></tr><tr><td>Sebastian Conde</td><td class='num'>$60.00</td><td class='fam'>—</td></tr><tr><td>Sebastián Melo</td><td class='num'>$60.00</td><td class='fam'>—</td></tr><tr><td>Sofía Carpio</td><td class='num'>$55.00</td><td class='fam'>Familia Carpio</td></tr><tr><td>Sophia Sáez</td><td class='num'>$60.00</td><td class='fam'>—</td></tr><tr><td>Sophie Lebrón</td><td class='num'>$65.00</td><td class='fam'>—</td></tr><tr><td>Sra. Carmen Salas</td><td class='num'>$45.00</td><td class='fam'>—</td></tr><tr><td>Sylvia Gómez</td><td class='num'>$40.00</td><td class='fam'>Familia Paz y Miño</td></tr><tr><td>Valentina Santamaría</td><td class='num'>$40.00</td><td class='fam'>—</td></tr><tr><td>Vicky Ortíz</td><td class='num'>$35.00</td><td class='fam'>—</td></tr><tr><td>Victoria Terán</td><td class='num'>$35.00</td><td class='fam'>—</td></tr></tbody></table></div>
+</section>
+
+<section>
+<h2><span class="dot" style="background:var(--lilac)"></span>Ingresos mes a mes</h2>
+<div class='barrow'><span class='blab'>Sep 2024</span><span class='btrack'><span class='bfill' style='width:50%'></span></span><span class='bval'>$1,415.00</span></div><div class='barrow'><span class='blab'>Oct 2024</span><span class='btrack'><span class='bfill' style='width:44%'></span></span><span class='bval'>$1,241.00</span></div><div class='barrow'><span class='blab'>Nov 2024</span><span class='btrack'><span class='bfill' style='width:49%'></span></span><span class='bval'>$1,390.00</span></div><div class='barrow'><span class='blab'>Dic 2024</span><span class='btrack'><span class='bfill' style='width:55%'></span></span><span class='bval'>$1,557.00</span></div><div class='barrow'><span class='blab'>Ene 2025</span><span class='btrack'><span class='bfill' style='width:54%'></span></span><span class='bval'>$1,553.00</span></div><div class='barrow'><span class='blab'>Feb 2025</span><span class='btrack'><span class='bfill' style='width:51%'></span></span><span class='bval'>$1,446.25</span></div><div class='barrow'><span class='blab'>Mar 2025</span><span class='btrack'><span class='bfill' style='width:57%'></span></span><span class='bval'>$1,615.00</span></div><div class='barrow'><span class='blab'>Abr 2025</span><span class='btrack'><span class='bfill' style='width:56%'></span></span><span class='bval'>$1,583.00</span></div><div class='barrow'><span class='blab'>May 2025</span><span class='btrack'><span class='bfill' style='width:58%'></span></span><span class='bval'>$1,662.00</span></div><div class='barrow'><span class='blab'>Jun 2025</span><span class='btrack'><span class='bfill' style='width:37%'></span></span><span class='bval'>$1,042.00</span></div><div class='barrow'><span class='blab'>Jul 2025</span><span class='btrack'><span class='bfill' style='width:22%'></span></span><span class='bval'>$615.00</span></div><div class='barrow'><span class='blab'>Ago 2025</span><span class='btrack'><span class='bfill' style='width:36%'></span></span><span class='bval'>$1,033.00</span></div><div class='barrow'><span class='blab'>Sep 2025</span><span class='btrack'><span class='bfill' style='width:45%'></span></span><span class='bval'>$1,288.00</span></div><div class='barrow'><span class='blab'>Oct 2025</span><span class='btrack'><span class='bfill' style='width:55%'></span></span><span class='bval'>$1,560.50</span></div><div class='barrow'><span class='blab'>Nov 2025</span><span class='btrack'><span class='bfill' style='width:61%'></span></span><span class='bval'>$1,728.00</span></div><div class='barrow'><span class='blab'>Dic 2025</span><span class='btrack'><span class='bfill' style='width:54%'></span></span><span class='bval'>$1,540.50</span></div><div class='barrow'><span class='blab'>Ene 2026</span><span class='btrack'><span class='bfill' style='width:68%'></span></span><span class='bval'>$1,929.00</span></div><div class='barrow'><span class='blab'>Feb 2026</span><span class='btrack'><span class='bfill' style='width:79%'></span></span><span class='bval'>$2,240.00</span></div><div class='barrow'><span class='blab'>Mar 2026</span><span class='btrack'><span class='bfill' style='width:98%'></span></span><span class='bval'>$2,794.50</span></div><div class='barrow'><span class='blab'>Abr 2026</span><span class='btrack'><span class='bfill' style='width:100%'></span></span><span class='bval'>$2,846.35</span></div><div class='barrow'><span class='blab'>May 2026</span><span class='btrack'><span class='bfill' style='width:100%'></span></span><span class='bval'>$2,852.00</span></div><div class='barrow'><span class='blab'>Jun 2026</span><span class='btrack'><span class='bfill' style='width:31%'></span></span><span class='bval'>$880.00</span></div>
+</section>
+
+<section>
+<h2><span class="dot" style="background:var(--mustard)"></span>Totales</h2>
+<div class="tipos">
+<div class="tipo"><span>2024</span><b>$5,603.00</b></div>
+<div class="tipo"><span>2025</span><b>$21,214.25</b></div>
+<div class="tipo"><span>2026</span><b>$13,541.85</b></div>
+</div>
+<div class="tipos" style="margin-top:12px"><div class='tipo'><span>Mensualidad</span><b>$35,811.10</b></div><div class='tipo'><span>Vacacional</span><b>$4,490.00</b></div><div class='tipo'><span>Evento</span><b>$58.00</b></div></div>
+</section>
+
+<section>
+<h2><span class="dot" style="background:var(--mustard)"></span>Consideraciones para la facturación</h2>
+<div class="consider">
+<h4>Una factura por familia</h4>
+<p>Los grupos familiares (Carillo, Tapia, Valencia, Gauaña, Urbina, Carpio, Paz y Miño) pagan y se facturan en una sola factura que cubre a todos sus integrantes.</p>
+<h4 style="margin-top:16px">Mensualidad variable</h4>
+<p>Algunos alumnos cambian de 4 horas a 2 o 1 hora al mes, así que su mensualidad varía mes a mes. La cuota mostrada es la referencia, no un valor fijo para todos.</p>
+</div>
+</section>
+
+<section>
+<h2><span class="dot" style="background:var(--coral)"></span>Lo que aún falta revisar</h2>
+<div class="flag"><h4>22 pagos sin nombre · $1,272.50</h4><p>Cobros anotados sin nombre de quién pagó. Identificarlos cuando se pueda.</p></div>
+<div class="flag"><h4>31 pagos de familias antiguas sin repartir</h4><p>De familias que ya no asisten; el dinero está contado, solo no dividido entre los hijos.</p></div>
+</section>
+
+<div class="note"><b>Si todo quedó bien en esta v2</b>, lo subimos a Odoo tal cual. Si todavía hay algo que ajustar, dímelo y hacemos una v3. ❤️</div>
+<footer>Luz y Arte Bernal · Revisión v2 · para Tati e Isaac</footer>
+</div></body></html>

@@ -1,0 +1,179 @@
+{
+ "mapping": {
+  "F01": "REVISAR",
+  "F02": "LYAB-ALU-033",
+  "F03": "LYAB-ALU-067",
+  "F04": "LYAB-ALU-091",
+  "F05": "REVISAR",
+  "F06": "REVISAR",
+  "F07": "LYAB-ALU-005",
+  "F08": "LYAB-ALU-056",
+  "F09": "LYAB-ALU-031",
+  "F10": "LYAB-ALU-032",
+  "F11": "LYAB-ALU-007",
+  "F12": "LYAB-ALU-092",
+  "F13": "LYAB-ALU-021",
+  "F14": "REVISAR",
+  "F15": "LYAB-ALU-121",
+  "F16": "LYAB-ALU-017",
+  "F17": "LYAB-ALU-013",
+  "F18": "LYAB-ALU-082",
+  "F19": "LYAB-ALU-098",
+  "F20": "LYAB-ALU-053",
+  "F21": "LYAB-ALU-068",
+  "F22": "LYAB-ALU-006",
+  "F23": "LYAB-ALU-083",
+  "F24": "LYAB-ALU-052",
+  "F25": "LYAB-ALU-035",
+  "F26": "REVISAR",
+  "F27": "LYAB-ALU-008",
+  "F28": "LYAB-ALU-076",
+  "F29": "LYAB-ALU-095",
+  "F30": "REVISAR",
+  "F31": "LYAB-ALU-055",
+  "F32": "REVISAR",
+  "F33": "LYAB-ALU-071",
+  "F34": "LYAB-ALU-081",
+  "F35": "LYAB-ALU-022",
+  "F36": "LYAB-ALU-011",
+  "F37": "REVISAR",
+  "F38": "REVISAR",
+  "F39": "REVISAR",
+  "F40": "LYAB-ALU-065",
+  "F41": "LYAB-ALU-117",
+  "F42": "LYAB-ALU-001",
+  "F43": "LYAB-ALU-106",
+  "F44": "LYAB-ALU-028",
+  "F45": "LYAB-ALU-073",
+  "F46": "REVISAR",
+  "F47": "LYAB-ALU-094",
+  "F48": "LYAB-ALU-124",
+  "F49": "LYAB-ALU-042",
+  "F50": "LYAB-ALU-089",
+  "F51": "LYAB-ALU-125",
+  "F52": "REVISAR",
+  "F53": "LYAB-ALU-057",
+  "F54": "LYAB-ALU-130",
+  "F55": "LYAB-ALU-129",
+  "F56": "LYAB-ALU-133",
+  "F57": "LYAB-ALU-128",
+  "F58": "LYAB-ALU-127",
+  "F59": "LYAB-ALU-131",
+  "F60": "LYAB-ALU-123",
+  "F61": "LYAB-ALU-132",
+  "F62": "LYAB-ALU-122",
+  "F63": "REVISAR"
+ },
+ "revisar_resueltos": {
+  "F01": {
+   "estado": "descartado",
+   "motivo": "no esta en Odoo / nunca asistio"
+  },
+  "F05": {
+   "estado": "descartado",
+   "motivo": "no esta en Odoo"
+  },
+  "F06": {
+   "estado": "descartado",
+   "motivo": "no esta en Odoo"
+  },
+  "F14": {
+   "estado": "descartado",
+   "motivo": "no esta en Odoo"
+  },
+  "F26": {
+   "estado": "descartado",
+   "motivo": "no esta en Odoo"
+  },
+  "F30": {
+   "estado": "descartado",
+   "motivo": "no esta en Odoo"
+  },
+  "F32": {
+   "estado": "cruzado",
+   "id": "LYAB-ALU-120",
+   "nombre": "Vicky Ortiz",
+   "fecha_inicio": "2026-03-04",
+   "valor_mensual": 35
+  },
+  "F37": {
+   "estado": "descartado",
+   "motivo": "no esta en Odoo"
+  },
+  "F38": {
+   "estado": "pendiente_manual_tati",
+   "motivo": "La ficha es de Amylee (hermana mayor, retirada). La activa es Amelia (hermana menor) que volvio pero NO lleno ficha nueva. NO cargar F38 automaticamente. Tati llena a mano el registro de Amelia (activa) despues.",
+   "registro_base_relacionado": "LYAB-ALU-010 (Amylee - Amelia, mezclado)"
+  },
+  "F39": {
+   "estado": "cruzado",
+   "id": "LYAB-ALU-018",
+   "nombre": "Ariel Pomboza",
+   "nombre_legal": "Gabriel Alejandro Pomboza Pareja",
+   "apodo": "Ariel",
+   "valor_mensual": 60,
+   "estado_alumno": "activo",
+   "nota": "Gabriel Pomboza = Ariel Pomboza (confirmado por Isaac). Base mostraba 'pendiente', se actualiza a activo."
+  },
+  "F46a": {
+   "estado": "cruzado",
+   "id": "LYAB-ALU-086",
+   "nombre": "Martina Carpio",
+   "nombre_legal": "Martina Carpio",
+   "apodo": "Martina",
+   "valor_mensual": 60,
+   "fecha_nacimiento": "2015-10-14",
+   "compartido": {
+    "rep": "Jeanette Elizabeth Sampedro Garcés",
+    "tel": "0995793966 - 0983514975",
+    "dir": "Sangolqui",
+    "conocio": "Facebook",
+    "fact": "Jeanette Sampedro 1803572591 Rancho Viejo janely_s@yahoo.es",
+    "finsc": "2026-05-04",
+    "cumple": "2015-10-14",
+    "curso": "Pintura y Dibujo",
+    "nivel": "Ninguno"
+   },
+   "nota": "Ficha F46 dividida: gemela 1 de 2. Representante Jeanette Sampedro."
+  },
+  "F46b": {
+   "estado": "cruzado",
+   "id": "LYAB-ALU-110",
+   "nombre": "Sofia Carpio",
+   "nombre_legal": "Sofia Carpio",
+   "apodo": "Sofia",
+   "valor_mensual": 55,
+   "fecha_nacimiento": "2015-10-14",
+   "compartido": {
+    "rep": "Jeanette Elizabeth Sampedro Garcés",
+    "tel": "0995793966 - 0983514975",
+    "dir": "Sangolqui",
+    "conocio": "Facebook",
+    "fact": "Jeanette Sampedro 1803572591 Rancho Viejo janely_s@yahoo.es",
+    "finsc": "2026-05-04",
+    "cumple": "2015-10-14",
+    "curso": "Pintura y Dibujo",
+    "nivel": "Ninguno"
+   },
+   "nota": "Ficha F46 dividida: gemela 2 de 2. Representante Jeanette Sampedro."
+  },
+  "F46": {
+   "estado": "dividida",
+   "en": [
+    "F46a",
+    "F46b"
+   ],
+   "motivo": "Una sola ficha para 2 gemelas; separada en Martina (086,$60) y Sofia (110,$55)."
+  },
+  "F52": {
+   "estado": "duplicado",
+   "de": "F51",
+   "id": "LYAB-ALU-125",
+   "motivo": "Mismo Iaan repetido por el representante en la casilla de 2do alumno."
+  },
+  "F63": {
+   "estado": "descartado",
+   "motivo": "Fila basura: fecha en el campo de estudiante, apodo invalido."
+  }
+ }
+}

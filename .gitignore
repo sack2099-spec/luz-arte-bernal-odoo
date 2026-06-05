@@ -1,0 +1,11 @@
+# Credenciales y configuración local con secrets
+.mcp.json
+
+# Archivos temporales
+*.tmp
+*.log
+C:/Temp/
+
+# Python
+__pycache__/
+*.pyc

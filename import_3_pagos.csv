@@ -1,0 +1,703 @@
+id,x_name,x_lyab_alumno_id/id,x_lyab_representante_id/id,x_lyab_periodo,x_lyab_valor_esperado,x_lyab_valor_pagado,x_lyab_tipo,x_lyab_estado_prorrateo,x_lyab_fuente_celda,x_lyab_observacion,x_company_id
+pago_LYAB_PAG_0001,LYAB-PAG-0001,alu_LYAB_ALU_099,rep_LYAB_REP_087,2026-01,,55.0,mensualidad,na,P2026!fila2(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0002,LYAB-PAG-0002,alu_LYAB_ALU_077,rep_LYAB_REP_012,2026-01,,55.0,mensualidad,na,P2026!fila3(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0003,LYAB-PAG-0003,alu_LYAB_ALU_077,rep_LYAB_REP_012,2026-02,,55.0,mensualidad,na,P2026!fila3(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0004,LYAB-PAG-0004,alu_LYAB_ALU_026,rep_LYAB_REP_034,2026-01,30.0,30.0,mensualidad,na,P2026!fila4(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0005,LYAB-PAG-0005,alu_LYAB_ALU_026,rep_LYAB_REP_034,2026-02,30.0,30.0,mensualidad,na,P2026!fila4(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0006,LYAB-PAG-0006,alu_LYAB_ALU_026,rep_LYAB_REP_034,2026-03,30.0,30.0,mensualidad,na,P2026!fila4(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0007,LYAB-PAG-0007,alu_LYAB_ALU_026,rep_LYAB_REP_034,2026-04,30.0,30.0,mensualidad,na,P2026!fila4(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0008,LYAB-PAG-0008,alu_LYAB_ALU_026,rep_LYAB_REP_034,2026-05,30.0,30.0,mensualidad,na,P2026!fila4(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0009,LYAB-PAG-0009,alu_LYAB_ALU_029,rep_LYAB_REP_037,2026-01,55.0,55.0,mensualidad,na,P2026!fila5(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0010,LYAB-PAG-0010,alu_LYAB_ALU_029,rep_LYAB_REP_037,2026-02,55.0,55.0,mensualidad,na,P2026!fila5(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0011,LYAB-PAG-0011,alu_LYAB_ALU_029,rep_LYAB_REP_037,2026-03,55.0,55.0,mensualidad,na,P2026!fila5(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0012,LYAB-PAG-0012,alu_LYAB_ALU_029,rep_LYAB_REP_037,2026-04,55.0,55.0,mensualidad,na,P2026!fila5(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0013,LYAB-PAG-0013,alu_LYAB_ALU_029,rep_LYAB_REP_037,2026-05,55.0,55.0,mensualidad,na,P2026!fila5(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0014,LYAB-PAG-0014,alu_LYAB_ALU_029,rep_LYAB_REP_037,2026-06,55.0,55.0,mensualidad,na,P2026!fila5(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0015,LYAB-PAG-0015,alu_LYAB_ALU_051,rep_LYAB_REP_051,2026-01,30.0,30.0,mensualidad,na,P2026!fila6(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0016,LYAB-PAG-0016,alu_LYAB_ALU_051,rep_LYAB_REP_051,2026-02,30.0,30.0,mensualidad,na,P2026!fila6(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0017,LYAB-PAG-0017,alu_LYAB_ALU_051,rep_LYAB_REP_051,2026-03,30.0,30.0,mensualidad,na,P2026!fila6(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0018,LYAB-PAG-0018,alu_LYAB_ALU_051,rep_LYAB_REP_051,2026-04,30.0,30.0,mensualidad,na,P2026!fila6(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0019,LYAB-PAG-0019,,,2026-01,,50.0,mensualidad,no_mapeado,P2026!fila7(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0020,LYAB-PAG-0020,alu_LYAB_ALU_096,rep_LYAB_REP_085,2026-01,90.0,90.0,mensualidad,na,P2026!fila8(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0021,LYAB-PAG-0021,alu_LYAB_ALU_096,rep_LYAB_REP_085,2026-02,90.0,90.0,mensualidad,na,P2026!fila8(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0022,LYAB-PAG-0022,alu_LYAB_ALU_096,rep_LYAB_REP_085,2026-03,90.0,90.0,mensualidad,na,P2026!fila8(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0023,LYAB-PAG-0023,alu_LYAB_ALU_096,rep_LYAB_REP_085,2026-04,90.0,90.0,mensualidad,na,P2026!fila8(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0024,LYAB-PAG-0024,alu_LYAB_ALU_096,rep_LYAB_REP_085,2026-05,90.0,90.0,mensualidad,na,P2026!fila8(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0025,LYAB-PAG-0025,alu_LYAB_ALU_069,rep_LYAB_REP_065,2026-01,50.0,50.0,mensualidad,na,P2026!fila9(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0026,LYAB-PAG-0026,alu_LYAB_ALU_069,rep_LYAB_REP_065,2026-02,50.0,50.0,mensualidad,na,P2026!fila9(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0027,LYAB-PAG-0027,alu_LYAB_ALU_069,rep_LYAB_REP_065,2026-03,50.0,50.0,mensualidad,na,P2026!fila9(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0028,LYAB-PAG-0028,alu_LYAB_ALU_069,rep_LYAB_REP_065,2026-04,50.0,50.0,mensualidad,na,P2026!fila9(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0029,LYAB-PAG-0029,alu_LYAB_ALU_069,rep_LYAB_REP_065,2026-05,50.0,50.0,mensualidad,na,P2026!fila9(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0030,LYAB-PAG-0030,alu_LYAB_ALU_069,rep_LYAB_REP_065,2026-06,50.0,50.0,mensualidad,na,P2026!fila9(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0031,LYAB-PAG-0031,alu_LYAB_ALU_020,rep_LYAB_REP_028,2026-01,75.0,75.0,mensualidad,na,P2026!fila10(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0032,LYAB-PAG-0032,alu_LYAB_ALU_020,rep_LYAB_REP_028,2026-02,75.0,75.0,mensualidad,na,P2026!fila10(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0033,LYAB-PAG-0033,alu_LYAB_ALU_020,rep_LYAB_REP_028,2026-03,75.0,75.0,mensualidad,na,P2026!fila10(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0034,LYAB-PAG-0034,alu_LYAB_ALU_020,rep_LYAB_REP_028,2026-04,75.0,75.0,mensualidad,na,P2026!fila10(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0035,LYAB-PAG-0035,alu_LYAB_ALU_020,rep_LYAB_REP_028,2026-05,75.0,75.0,mensualidad,na,P2026!fila10(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0036,LYAB-PAG-0036,alu_LYAB_ALU_020,rep_LYAB_REP_028,2026-06,75.0,75.0,mensualidad,na,P2026!fila10(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0635,LYAB-PAG-0635,alu_LYAB_ALU_033,rep_LYAB_REP_001,2026-01,110.0,55.0,mensualidad,aplicado,P2026!fila11(L),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0037,Luz y Arte Bernal
+pago_LYAB_PAG_0636,LYAB-PAG-0636,alu_LYAB_ALU_003,rep_LYAB_REP_001,2026-01,110.0,55.0,mensualidad,aplicado,P2026!fila11(L),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0037,Luz y Arte Bernal
+pago_LYAB_PAG_0637,LYAB-PAG-0637,alu_LYAB_ALU_033,rep_LYAB_REP_001,2026-02,110.0,55.0,mensualidad,aplicado,P2026!fila11(L),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0038,Luz y Arte Bernal
+pago_LYAB_PAG_0638,LYAB-PAG-0638,alu_LYAB_ALU_003,rep_LYAB_REP_001,2026-02,110.0,55.0,mensualidad,aplicado,P2026!fila11(L),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0038,Luz y Arte Bernal
+pago_LYAB_PAG_0639,LYAB-PAG-0639,alu_LYAB_ALU_033,rep_LYAB_REP_001,2026-03,110.0,55.0,mensualidad,aplicado,P2026!fila11(L),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0039,Luz y Arte Bernal
+pago_LYAB_PAG_0640,LYAB-PAG-0640,alu_LYAB_ALU_003,rep_LYAB_REP_001,2026-03,110.0,55.0,mensualidad,aplicado,P2026!fila11(L),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0039,Luz y Arte Bernal
+pago_LYAB_PAG_0641,LYAB-PAG-0641,alu_LYAB_ALU_033,rep_LYAB_REP_001,2026-04,110.0,55.0,mensualidad,aplicado,P2026!fila11(L),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0040,Luz y Arte Bernal
+pago_LYAB_PAG_0642,LYAB-PAG-0642,alu_LYAB_ALU_003,rep_LYAB_REP_001,2026-04,110.0,55.0,mensualidad,aplicado,P2026!fila11(L),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0040,Luz y Arte Bernal
+pago_LYAB_PAG_0643,LYAB-PAG-0643,alu_LYAB_ALU_033,rep_LYAB_REP_001,2026-05,55.0,27.5,mensualidad,aplicado,P2026!fila11(R),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0041,Luz y Arte Bernal
+pago_LYAB_PAG_0644,LYAB-PAG-0644,alu_LYAB_ALU_003,rep_LYAB_REP_001,2026-05,55.0,27.5,mensualidad,aplicado,P2026!fila11(R),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0041,Luz y Arte Bernal
+pago_LYAB_PAG_0042,LYAB-PAG-0042,alu_LYAB_ALU_003,rep_LYAB_REP_001,2026-05,55.0,55.0,mensualidad,na,P2026!fila12(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0043,LYAB-PAG-0043,alu_LYAB_ALU_060,rep_LYAB_REP_059,2026-01,,150.0,mensualidad,na,P2026!fila13(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0044,LYAB-PAG-0044,alu_LYAB_ALU_060,rep_LYAB_REP_059,2026-02,,150.0,mensualidad,na,P2026!fila13(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0045,LYAB-PAG-0045,alu_LYAB_ALU_060,rep_LYAB_REP_059,2026-03,,75.0,mensualidad,na,P2026!fila13(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0046,LYAB-PAG-0046,alu_LYAB_ALU_131,rep_LYAB_REP_112,2026-06,100.0,100.0,mensualidad,na,P2026!fila13(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0047,LYAB-PAG-0047,alu_LYAB_ALU_064,rep_LYAB_REP_061,2026-01,55.0,55.0,mensualidad,na,P2026!fila14(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0048,LYAB-PAG-0048,alu_LYAB_ALU_064,rep_LYAB_REP_061,2026-02,55.0,55.0,mensualidad,na,P2026!fila14(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0049,LYAB-PAG-0049,alu_LYAB_ALU_064,rep_LYAB_REP_061,2026-03,55.0,55.0,mensualidad,na,P2026!fila14(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0050,LYAB-PAG-0050,alu_LYAB_ALU_064,rep_LYAB_REP_061,2026-04,55.0,55.0,mensualidad,na,P2026!fila14(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0051,LYAB-PAG-0051,alu_LYAB_ALU_064,rep_LYAB_REP_061,2026-05,55.0,55.0,mensualidad,na,P2026!fila14(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0052,LYAB-PAG-0052,alu_LYAB_ALU_040,rep_LYAB_REP_044,2026-01,,50.0,mensualidad,na,P2026!fila15(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0053,LYAB-PAG-0053,alu_LYAB_ALU_040,rep_LYAB_REP_044,2026-02,,50.0,mensualidad,na,P2026!fila15(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0054,LYAB-PAG-0054,alu_LYAB_ALU_040,rep_LYAB_REP_044,2026-05,50.0,20.0,mensualidad,na,P2026!fila15(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0055,LYAB-PAG-0055,alu_LYAB_ALU_067,rep_LYAB_REP_063,2026-01,60.0,35.0,mensualidad,na,P2026!fila16(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0056,LYAB-PAG-0056,alu_LYAB_ALU_067,rep_LYAB_REP_063,2026-02,60.0,35.0,mensualidad,na,P2026!fila16(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0057,LYAB-PAG-0057,alu_LYAB_ALU_067,rep_LYAB_REP_063,2026-03,60.0,60.0,mensualidad,na,P2026!fila16(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0058,LYAB-PAG-0058,alu_LYAB_ALU_067,rep_LYAB_REP_063,2026-04,60.0,60.0,mensualidad,na,P2026!fila16(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0059,LYAB-PAG-0059,alu_LYAB_ALU_067,rep_LYAB_REP_063,2026-05,60.0,60.0,mensualidad,na,P2026!fila16(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0060,LYAB-PAG-0060,alu_LYAB_ALU_025,rep_LYAB_REP_033,2026-01,50.0,50.0,mensualidad,na,P2026!fila17(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0061,LYAB-PAG-0061,alu_LYAB_ALU_025,rep_LYAB_REP_033,2026-02,50.0,50.0,mensualidad,na,P2026!fila17(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0062,LYAB-PAG-0062,alu_LYAB_ALU_025,rep_LYAB_REP_033,2026-03,50.0,50.0,mensualidad,na,P2026!fila17(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0063,LYAB-PAG-0063,alu_LYAB_ALU_025,rep_LYAB_REP_033,2026-04,50.0,50.0,mensualidad,na,P2026!fila17(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0064,LYAB-PAG-0064,alu_LYAB_ALU_025,rep_LYAB_REP_033,2026-05,50.0,50.0,mensualidad,na,P2026!fila17(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0065,LYAB-PAG-0065,alu_LYAB_ALU_025,rep_LYAB_REP_033,2026-06,50.0,50.0,mensualidad,na,P2026!fila17(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0066,LYAB-PAG-0066,alu_LYAB_ALU_072,rep_LYAB_REP_067,2026-01,60.0,60.0,mensualidad,na,P2026!fila18(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0067,LYAB-PAG-0067,alu_LYAB_ALU_072,rep_LYAB_REP_067,2026-02,60.0,60.0,mensualidad,na,P2026!fila18(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0068,LYAB-PAG-0068,alu_LYAB_ALU_072,rep_LYAB_REP_067,2026-03,60.0,60.0,mensualidad,na,P2026!fila18(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0645,LYAB-PAG-0645,alu_LYAB_ALU_115,rep_LYAB_REP_002,2026-01,83.0,30.0,mensualidad,aplicado,P2026!fila19(L),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0069,Luz y Arte Bernal
+pago_LYAB_PAG_0646,LYAB-PAG-0646,alu_LYAB_ALU_116,rep_LYAB_REP_002,2026-01,83.0,30.0,mensualidad,aplicado,P2026!fila19(L),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0069,Luz y Arte Bernal
+pago_LYAB_PAG_0647,LYAB-PAG-0647,alu_LYAB_ALU_004,rep_LYAB_REP_002,2026-01,83.0,23.0,mensualidad,aplicado,P2026!fila19(L),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0069,Luz y Arte Bernal
+pago_LYAB_PAG_0648,LYAB-PAG-0648,alu_LYAB_ALU_115,rep_LYAB_REP_002,2026-02,83.0,30.0,mensualidad,aplicado,P2026!fila19(L),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0070,Luz y Arte Bernal
+pago_LYAB_PAG_0649,LYAB-PAG-0649,alu_LYAB_ALU_116,rep_LYAB_REP_002,2026-02,83.0,30.0,mensualidad,aplicado,P2026!fila19(L),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0070,Luz y Arte Bernal
+pago_LYAB_PAG_0650,LYAB-PAG-0650,alu_LYAB_ALU_004,rep_LYAB_REP_002,2026-02,83.0,23.0,mensualidad,aplicado,P2026!fila19(L),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0070,Luz y Arte Bernal
+pago_LYAB_PAG_0651,LYAB-PAG-0651,alu_LYAB_ALU_115,rep_LYAB_REP_002,2026-03,83.0,30.0,mensualidad,aplicado,P2026!fila19(L),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0071,Luz y Arte Bernal
+pago_LYAB_PAG_0652,LYAB-PAG-0652,alu_LYAB_ALU_116,rep_LYAB_REP_002,2026-03,83.0,30.0,mensualidad,aplicado,P2026!fila19(L),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0071,Luz y Arte Bernal
+pago_LYAB_PAG_0653,LYAB-PAG-0653,alu_LYAB_ALU_004,rep_LYAB_REP_002,2026-03,83.0,23.0,mensualidad,aplicado,P2026!fila19(L),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0071,Luz y Arte Bernal
+pago_LYAB_PAG_0654,LYAB-PAG-0654,alu_LYAB_ALU_115,rep_LYAB_REP_002,2026-04,83.0,30.0,mensualidad,aplicado,P2026!fila19(L),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0072,Luz y Arte Bernal
+pago_LYAB_PAG_0655,LYAB-PAG-0655,alu_LYAB_ALU_116,rep_LYAB_REP_002,2026-04,83.0,30.0,mensualidad,aplicado,P2026!fila19(L),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0072,Luz y Arte Bernal
+pago_LYAB_PAG_0656,LYAB-PAG-0656,alu_LYAB_ALU_004,rep_LYAB_REP_002,2026-04,83.0,23.0,mensualidad,aplicado,P2026!fila19(L),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0072,Luz y Arte Bernal
+pago_LYAB_PAG_0657,LYAB-PAG-0657,alu_LYAB_ALU_115,rep_LYAB_REP_002,2026-05,,30.0,mensualidad,aplicado,P2026!fila19(R),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0073,Luz y Arte Bernal
+pago_LYAB_PAG_0658,LYAB-PAG-0658,alu_LYAB_ALU_116,rep_LYAB_REP_002,2026-05,,30.0,mensualidad,aplicado,P2026!fila19(R),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0073,Luz y Arte Bernal
+pago_LYAB_PAG_0659,LYAB-PAG-0659,alu_LYAB_ALU_004,rep_LYAB_REP_002,2026-05,,23.0,mensualidad,aplicado,P2026!fila19(R),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0073,Luz y Arte Bernal
+pago_LYAB_PAG_0660,LYAB-PAG-0660,alu_LYAB_ALU_102,rep_LYAB_REP_014,2026-02,,35.0,mensualidad,aplicado,P2026!fila20(L),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0074,Luz y Arte Bernal
+pago_LYAB_PAG_0661,LYAB-PAG-0661,alu_LYAB_ALU_091,rep_LYAB_REP_014,2026-02,,35.0,mensualidad,aplicado,P2026!fila20(L),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0074,Luz y Arte Bernal
+pago_LYAB_PAG_0662,LYAB-PAG-0662,alu_LYAB_ALU_102,rep_LYAB_REP_014,2026-03,,35.0,mensualidad,aplicado,P2026!fila20(L),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0075,Luz y Arte Bernal
+pago_LYAB_PAG_0663,LYAB-PAG-0663,alu_LYAB_ALU_091,rep_LYAB_REP_014,2026-03,,35.0,mensualidad,aplicado,P2026!fila20(L),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0075,Luz y Arte Bernal
+pago_LYAB_PAG_0664,LYAB-PAG-0664,alu_LYAB_ALU_102,rep_LYAB_REP_014,2026-04,,35.0,mensualidad,aplicado,P2026!fila20(L),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0076,Luz y Arte Bernal
+pago_LYAB_PAG_0665,LYAB-PAG-0665,alu_LYAB_ALU_091,rep_LYAB_REP_014,2026-04,,35.0,mensualidad,aplicado,P2026!fila20(L),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0076,Luz y Arte Bernal
+pago_LYAB_PAG_0077,LYAB-PAG-0077,alu_LYAB_ALU_109,rep_LYAB_REP_096,2026-01,60.0,60.0,mensualidad,na,P2026!fila21(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0078,LYAB-PAG-0078,alu_LYAB_ALU_109,rep_LYAB_REP_096,2026-03,60.0,60.0,mensualidad,na,P2026!fila21(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0079,LYAB-PAG-0079,alu_LYAB_ALU_109,rep_LYAB_REP_096,2026-04,60.0,60.0,mensualidad,na,P2026!fila21(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0080,LYAB-PAG-0080,,,2026-01,,15.0,mensualidad,no_mapeado,P2026!fila22(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0081,LYAB-PAG-0081,,,2026-02,,45.0,mensualidad,no_mapeado,P2026!fila22(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0082,LYAB-PAG-0082,,,2026-03,,25.0,mensualidad,no_mapeado,P2026!fila22(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0083,LYAB-PAG-0083,alu_LYAB_ALU_122,rep_LYAB_REP_106,2026-06,65.0,65.0,mensualidad,na,P2026!fila22(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0084,LYAB-PAG-0084,alu_LYAB_ALU_007,rep_LYAB_REP_019,2026-01,35.0,35.0,mensualidad,na,P2026!fila23(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0085,LYAB-PAG-0085,alu_LYAB_ALU_007,rep_LYAB_REP_019,2026-02,35.0,35.0,mensualidad,na,P2026!fila23(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0086,LYAB-PAG-0086,alu_LYAB_ALU_007,rep_LYAB_REP_019,2026-03,35.0,35.0,mensualidad,na,P2026!fila23(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0087,LYAB-PAG-0087,alu_LYAB_ALU_007,rep_LYAB_REP_019,2026-04,35.0,35.0,mensualidad,na,P2026!fila23(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0088,LYAB-PAG-0088,alu_LYAB_ALU_107,rep_LYAB_REP_094,2026-01,55.0,55.0,mensualidad,na,P2026!fila24(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0089,LYAB-PAG-0089,alu_LYAB_ALU_107,rep_LYAB_REP_094,2026-02,55.0,55.0,mensualidad,na,P2026!fila24(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0090,LYAB-PAG-0090,alu_LYAB_ALU_107,rep_LYAB_REP_094,2026-03,55.0,55.0,mensualidad,na,P2026!fila24(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0091,LYAB-PAG-0091,alu_LYAB_ALU_107,rep_LYAB_REP_094,2026-04,55.0,55.0,mensualidad,na,P2026!fila24(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0092,LYAB-PAG-0092,alu_LYAB_ALU_107,rep_LYAB_REP_094,2026-05,55.0,55.0,mensualidad,na,P2026!fila24(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0093,LYAB-PAG-0093,alu_LYAB_ALU_039,rep_LYAB_REP_043,2026-01,50.0,50.0,mensualidad,na,P2026!fila25(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0094,LYAB-PAG-0094,alu_LYAB_ALU_039,rep_LYAB_REP_043,2026-02,50.0,50.0,mensualidad,na,P2026!fila25(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0095,LYAB-PAG-0095,alu_LYAB_ALU_039,rep_LYAB_REP_043,2026-03,50.0,50.0,mensualidad,na,P2026!fila25(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0096,LYAB-PAG-0096,alu_LYAB_ALU_039,rep_LYAB_REP_043,2026-04,50.0,50.0,mensualidad,na,P2026!fila25(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0097,LYAB-PAG-0097,alu_LYAB_ALU_053,rep_LYAB_REP_053,2026-02,,60.0,mensualidad,na,P2026!fila26(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0098,LYAB-PAG-0098,alu_LYAB_ALU_053,rep_LYAB_REP_053,2026-03,,60.0,mensualidad,na,P2026!fila26(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0099,LYAB-PAG-0099,alu_LYAB_ALU_053,rep_LYAB_REP_053,2026-04,,60.0,mensualidad,na,P2026!fila26(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0742,LYAB-PAG-0742,alu_LYAB_ALU_127,rep_LYAB_REP_111,2026-05,105.0,40.0,mensualidad,aplicado,P2026!fila26(R),Prorrateo 40/105 confirmado Tati. Origen LYAB-PAG-0100,Luz y Arte Bernal
+pago_LYAB_PAG_0743,LYAB-PAG-0743,alu_LYAB_ALU_128,rep_LYAB_REP_111,2026-05,105.0,65.0,mensualidad,aplicado,P2026!fila26(R),Prorrateo 65/105 confirmado Tati. Origen LYAB-PAG-0100,Luz y Arte Bernal
+pago_LYAB_PAG_0101,LYAB-PAG-0101,,rep_LYAB_REP_005,2026-01,,120.0,mensualidad,pendiente,P2026!fila27(L),"PRORRATEO PENDIENTE entre: Anto Jiménez, Emi Jiménez",Luz y Arte Bernal
+pago_LYAB_PAG_0102,LYAB-PAG-0102,,rep_LYAB_REP_005,2026-02,,120.0,mensualidad,pendiente,P2026!fila27(L),"PRORRATEO PENDIENTE entre: Anto Jiménez, Emi Jiménez",Luz y Arte Bernal
+pago_LYAB_PAG_0103,LYAB-PAG-0103,,rep_LYAB_REP_005,2026-03,,120.0,mensualidad,pendiente,P2026!fila27(L),"PRORRATEO PENDIENTE entre: Anto Jiménez, Emi Jiménez",Luz y Arte Bernal
+pago_LYAB_PAG_0104,LYAB-PAG-0104,,rep_LYAB_REP_005,2026-04,,120.0,mensualidad,pendiente,P2026!fila27(L),"PRORRATEO PENDIENTE entre: Anto Jiménez, Emi Jiménez",Luz y Arte Bernal
+pago_LYAB_PAG_0105,LYAB-PAG-0105,alu_LYAB_ALU_075,rep_LYAB_REP_004,2026-05,35.0,35.0,mensualidad,na,P2026!fila27(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0666,LYAB-PAG-0666,alu_LYAB_ALU_012,rep_LYAB_REP_004,2026-01,70.0,35.0,mensualidad,aplicado,P2026!fila28(L),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0106,Luz y Arte Bernal
+pago_LYAB_PAG_0667,LYAB-PAG-0667,alu_LYAB_ALU_075,rep_LYAB_REP_004,2026-01,70.0,35.0,mensualidad,aplicado,P2026!fila28(L),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0106,Luz y Arte Bernal
+pago_LYAB_PAG_0668,LYAB-PAG-0668,alu_LYAB_ALU_012,rep_LYAB_REP_004,2026-03,70.0,35.0,mensualidad,aplicado,P2026!fila28(L),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0107,Luz y Arte Bernal
+pago_LYAB_PAG_0669,LYAB-PAG-0669,alu_LYAB_ALU_075,rep_LYAB_REP_004,2026-03,70.0,35.0,mensualidad,aplicado,P2026!fila28(L),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0107,Luz y Arte Bernal
+pago_LYAB_PAG_0670,LYAB-PAG-0670,alu_LYAB_ALU_012,rep_LYAB_REP_004,2026-04,70.0,35.0,mensualidad,aplicado,P2026!fila28(L),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0108,Luz y Arte Bernal
+pago_LYAB_PAG_0671,LYAB-PAG-0671,alu_LYAB_ALU_075,rep_LYAB_REP_004,2026-04,70.0,35.0,mensualidad,aplicado,P2026!fila28(L),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0108,Luz y Arte Bernal
+pago_LYAB_PAG_0672,LYAB-PAG-0672,alu_LYAB_ALU_012,rep_LYAB_REP_004,2026-05,35.0,17.5,mensualidad,aplicado,P2026!fila28(R),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0109,Luz y Arte Bernal
+pago_LYAB_PAG_0673,LYAB-PAG-0673,alu_LYAB_ALU_075,rep_LYAB_REP_004,2026-05,35.0,17.5,mensualidad,aplicado,P2026!fila28(R),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0109,Luz y Arte Bernal
+pago_LYAB_PAG_0110,LYAB-PAG-0110,alu_LYAB_ALU_119,rep_LYAB_REP_103,2026-02,,60.0,mensualidad,na,P2026!fila29(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0111,LYAB-PAG-0111,alu_LYAB_ALU_119,rep_LYAB_REP_103,2026-04,,36.0,mensualidad,na,P2026!fila29(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0112,LYAB-PAG-0112,alu_LYAB_ALU_119,rep_LYAB_REP_103,2026-05,,36.0,mensualidad,na,P2026!fila29(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0113,LYAB-PAG-0113,alu_LYAB_ALU_121,rep_LYAB_REP_105,2026-01,35.0,35.0,mensualidad,na,P2026!fila30(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0114,LYAB-PAG-0114,alu_LYAB_ALU_121,rep_LYAB_REP_105,2026-02,35.0,35.0,mensualidad,na,P2026!fila30(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0115,LYAB-PAG-0115,alu_LYAB_ALU_121,rep_LYAB_REP_105,2026-03,35.0,35.0,mensualidad,na,P2026!fila30(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0116,LYAB-PAG-0116,alu_LYAB_ALU_121,rep_LYAB_REP_105,2026-04,35.0,35.0,mensualidad,na,P2026!fila30(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0117,LYAB-PAG-0117,alu_LYAB_ALU_121,rep_LYAB_REP_105,2026-05,35.0,35.0,mensualidad,na,P2026!fila30(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0118,LYAB-PAG-0118,alu_LYAB_ALU_092,rep_LYAB_REP_082,2026-01,35.0,35.0,mensualidad,na,P2026!fila31(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0119,LYAB-PAG-0119,alu_LYAB_ALU_092,rep_LYAB_REP_082,2026-02,35.0,35.0,mensualidad,na,P2026!fila31(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0120,LYAB-PAG-0120,alu_LYAB_ALU_092,rep_LYAB_REP_082,2026-03,35.0,35.0,mensualidad,na,P2026!fila31(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0121,LYAB-PAG-0121,alu_LYAB_ALU_092,rep_LYAB_REP_082,2026-05,35.0,35.0,mensualidad,na,P2026!fila31(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0122,LYAB-PAG-0122,alu_LYAB_ALU_021,rep_LYAB_REP_029,2026-01,35.0,35.0,mensualidad,na,P2026!fila32(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0123,LYAB-PAG-0123,alu_LYAB_ALU_021,rep_LYAB_REP_029,2026-02,35.0,35.0,mensualidad,na,P2026!fila32(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0124,LYAB-PAG-0124,alu_LYAB_ALU_021,rep_LYAB_REP_029,2026-03,35.0,35.0,mensualidad,na,P2026!fila32(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0125,LYAB-PAG-0125,alu_LYAB_ALU_021,rep_LYAB_REP_029,2026-04,35.0,35.0,mensualidad,na,P2026!fila32(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0126,LYAB-PAG-0126,alu_LYAB_ALU_021,rep_LYAB_REP_029,2026-05,35.0,35.0,mensualidad,na,P2026!fila32(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0127,LYAB-PAG-0127,alu_LYAB_ALU_083,rep_LYAB_REP_076,2026-02,35.0,35.0,mensualidad,na,P2026!fila33(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0128,LYAB-PAG-0128,alu_LYAB_ALU_083,rep_LYAB_REP_076,2026-03,35.0,35.0,mensualidad,na,P2026!fila33(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0129,LYAB-PAG-0129,alu_LYAB_ALU_083,rep_LYAB_REP_076,2026-04,35.0,35.0,mensualidad,na,P2026!fila33(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0130,LYAB-PAG-0130,alu_LYAB_ALU_083,rep_LYAB_REP_076,2026-05,35.0,35.0,mensualidad,na,P2026!fila33(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0131,LYAB-PAG-0131,alu_LYAB_ALU_017,rep_LYAB_REP_026,2026-01,60.0,60.0,mensualidad,na,P2026!fila34(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0132,LYAB-PAG-0132,alu_LYAB_ALU_017,rep_LYAB_REP_026,2026-02,60.0,60.0,mensualidad,na,P2026!fila34(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0133,LYAB-PAG-0133,alu_LYAB_ALU_017,rep_LYAB_REP_026,2026-03,60.0,60.0,mensualidad,na,P2026!fila34(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0134,LYAB-PAG-0134,alu_LYAB_ALU_017,rep_LYAB_REP_026,2026-04,60.0,60.0,mensualidad,na,P2026!fila34(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0135,LYAB-PAG-0135,alu_LYAB_ALU_017,rep_LYAB_REP_026,2026-05,30.0,60.0,mensualidad,na,P2026!fila34(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0136,LYAB-PAG-0136,alu_LYAB_ALU_017,rep_LYAB_REP_026,2026-06,30.0,30.0,mensualidad,na,P2026!fila34(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0137,LYAB-PAG-0137,alu_LYAB_ALU_013,rep_LYAB_REP_023,2026-01,60.0,60.0,mensualidad,na,P2026!fila35(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0138,LYAB-PAG-0138,alu_LYAB_ALU_013,rep_LYAB_REP_023,2026-02,60.0,60.0,mensualidad,na,P2026!fila35(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0139,LYAB-PAG-0139,alu_LYAB_ALU_013,rep_LYAB_REP_023,2026-03,60.0,60.0,mensualidad,na,P2026!fila35(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0140,LYAB-PAG-0140,alu_LYAB_ALU_013,rep_LYAB_REP_023,2026-04,60.0,60.0,mensualidad,na,P2026!fila35(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0141,LYAB-PAG-0141,alu_LYAB_ALU_013,rep_LYAB_REP_023,2026-05,60.0,60.0,mensualidad,na,P2026!fila35(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0142,LYAB-PAG-0142,alu_LYAB_ALU_034,rep_LYAB_REP_038,2026-01,75.0,75.0,mensualidad,na,P2026!fila36(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0143,LYAB-PAG-0143,alu_LYAB_ALU_034,rep_LYAB_REP_038,2026-02,75.0,75.0,mensualidad,na,P2026!fila36(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0144,LYAB-PAG-0144,alu_LYAB_ALU_034,rep_LYAB_REP_038,2026-03,75.0,75.0,mensualidad,na,P2026!fila36(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0145,LYAB-PAG-0145,alu_LYAB_ALU_034,rep_LYAB_REP_038,2026-04,75.0,75.0,mensualidad,na,P2026!fila36(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0146,LYAB-PAG-0146,alu_LYAB_ALU_034,rep_LYAB_REP_038,2026-05,75.0,75.0,mensualidad,na,P2026!fila36(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0147,LYAB-PAG-0147,alu_LYAB_ALU_054,rep_LYAB_REP_054,2026-01,35.0,35.0,mensualidad,na,P2026!fila37(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0148,LYAB-PAG-0148,alu_LYAB_ALU_054,rep_LYAB_REP_054,2026-03,35.0,35.0,mensualidad,na,P2026!fila37(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0149,LYAB-PAG-0149,alu_LYAB_ALU_132,rep_LYAB_REP_113,2026-06,65.0,65.0,mensualidad,na,P2026!fila37(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0150,LYAB-PAG-0150,alu_LYAB_ALU_082,rep_LYAB_REP_075,2026-01,,35.0,mensualidad,na,P2026!fila38(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0151,LYAB-PAG-0151,alu_LYAB_ALU_082,rep_LYAB_REP_075,2026-02,,35.0,mensualidad,na,P2026!fila38(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0152,LYAB-PAG-0152,alu_LYAB_ALU_123,rep_LYAB_REP_107,2026-06,65.0,65.0,mensualidad,na,P2026!fila38(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0153,LYAB-PAG-0153,,,2026-02,,100.0,mensualidad,no_mapeado,P2026!fila39(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0154,LYAB-PAG-0154,,,2026-03,,92.5,mensualidad,no_mapeado,P2026!fila39(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0155,LYAB-PAG-0155,alu_LYAB_ALU_133,rep_LYAB_REP_114,2026-05,65.0,32.5,mensualidad,na,P2026!fila39(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0156,LYAB-PAG-0156,alu_LYAB_ALU_098,rep_LYAB_REP_086,2026-01,35.0,35.0,mensualidad,na,P2026!fila40(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0157,LYAB-PAG-0157,alu_LYAB_ALU_098,rep_LYAB_REP_086,2026-02,35.0,15.0,mensualidad,na,P2026!fila40(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0158,LYAB-PAG-0158,alu_LYAB_ALU_098,rep_LYAB_REP_086,2026-03,35.0,35.0,mensualidad,na,P2026!fila40(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0159,LYAB-PAG-0159,alu_LYAB_ALU_098,rep_LYAB_REP_086,2026-04,35.0,35.0,mensualidad,na,P2026!fila40(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0160,LYAB-PAG-0160,alu_LYAB_ALU_068,rep_LYAB_REP_064,2026-02,60.0,60.0,mensualidad,na,P2026!fila41(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0161,LYAB-PAG-0161,alu_LYAB_ALU_068,rep_LYAB_REP_064,2026-03,60.0,60.0,mensualidad,na,P2026!fila41(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0162,LYAB-PAG-0162,alu_LYAB_ALU_068,rep_LYAB_REP_064,2026-04,60.0,60.0,mensualidad,na,P2026!fila41(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0163,LYAB-PAG-0163,alu_LYAB_ALU_068,rep_LYAB_REP_064,2026-05,60.0,60.0,mensualidad,na,P2026!fila41(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0164,LYAB-PAG-0164,alu_LYAB_ALU_006,rep_LYAB_REP_018,2026-02,60.0,60.0,mensualidad,na,P2026!fila42(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0165,LYAB-PAG-0165,alu_LYAB_ALU_006,rep_LYAB_REP_018,2026-03,60.0,60.0,mensualidad,na,P2026!fila42(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0166,LYAB-PAG-0166,alu_LYAB_ALU_006,rep_LYAB_REP_018,2026-04,60.0,60.0,mensualidad,na,P2026!fila42(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0167,LYAB-PAG-0167,alu_LYAB_ALU_035,rep_LYAB_REP_039,2026-02,,60.0,mensualidad,na,P2026!fila43(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0168,LYAB-PAG-0168,alu_LYAB_ALU_035,rep_LYAB_REP_039,2026-03,,60.0,mensualidad,na,P2026!fila43(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0169,LYAB-PAG-0169,alu_LYAB_ALU_124,rep_LYAB_REP_108,2026-05,60.0,60.0,mensualidad,na,P2026!fila43(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0170,LYAB-PAG-0170,alu_LYAB_ALU_124,rep_LYAB_REP_108,2026-06,60.0,60.0,mensualidad,na,P2026!fila43(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0171,LYAB-PAG-0171,alu_LYAB_ALU_052,rep_LYAB_REP_052,2026-02,,60.0,mensualidad,na,P2026!fila44(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0172,LYAB-PAG-0172,alu_LYAB_ALU_052,rep_LYAB_REP_052,2026-03,,60.0,mensualidad,na,P2026!fila44(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0173,LYAB-PAG-0173,alu_LYAB_ALU_052,rep_LYAB_REP_052,2026-04,,60.0,mensualidad,na,P2026!fila44(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0174,LYAB-PAG-0174,alu_LYAB_ALU_125,rep_LYAB_REP_109,2026-05,35.0,35.0,mensualidad,na,P2026!fila44(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0175,LYAB-PAG-0175,alu_LYAB_ALU_057,rep_LYAB_REP_056,2026-05,65.0,65.0,mensualidad,na,P2026!fila45(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0176,LYAB-PAG-0176,alu_LYAB_ALU_008,rep_LYAB_REP_020,2026-03,60.0,60.0,mensualidad,na,P2026!fila46(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0177,LYAB-PAG-0177,alu_LYAB_ALU_008,rep_LYAB_REP_020,2026-04,60.0,60.0,mensualidad,na,P2026!fila46(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0178,LYAB-PAG-0178,alu_LYAB_ALU_008,rep_LYAB_REP_020,2026-05,35.0,60.0,mensualidad,na,P2026!fila46(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0179,LYAB-PAG-0179,alu_LYAB_ALU_008,rep_LYAB_REP_020,2026-06,35.0,35.0,mensualidad,na,P2026!fila46(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0180,LYAB-PAG-0180,alu_LYAB_ALU_095,rep_LYAB_REP_084,2026-03,60.0,60.0,mensualidad,na,P2026!fila47(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0181,LYAB-PAG-0181,alu_LYAB_ALU_095,rep_LYAB_REP_084,2026-04,60.0,60.0,mensualidad,na,P2026!fila47(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0182,LYAB-PAG-0182,alu_LYAB_ALU_095,rep_LYAB_REP_084,2026-05,60.0,60.0,mensualidad,na,P2026!fila47(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0183,LYAB-PAG-0183,alu_LYAB_ALU_095,rep_LYAB_REP_084,2026-06,60.0,60.0,mensualidad,na,P2026!fila47(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0184,LYAB-PAG-0184,alu_LYAB_ALU_076,rep_LYAB_REP_070,2026-03,60.0,60.0,mensualidad,na,P2026!fila48(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0185,LYAB-PAG-0185,alu_LYAB_ALU_076,rep_LYAB_REP_070,2026-04,60.0,60.0,mensualidad,na,P2026!fila48(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0186,LYAB-PAG-0186,alu_LYAB_ALU_076,rep_LYAB_REP_070,2026-05,60.0,60.0,mensualidad,na,P2026!fila48(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0187,LYAB-PAG-0187,alu_LYAB_ALU_108,rep_LYAB_REP_095,2026-03,60.0,60.0,mensualidad,na,P2026!fila49(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0188,LYAB-PAG-0188,alu_LYAB_ALU_108,rep_LYAB_REP_095,2026-04,60.0,60.0,mensualidad,na,P2026!fila49(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0189,LYAB-PAG-0189,alu_LYAB_ALU_108,rep_LYAB_REP_095,2026-05,30.0,60.0,mensualidad,na,P2026!fila49(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0190,LYAB-PAG-0190,alu_LYAB_ALU_108,rep_LYAB_REP_095,2026-06,30.0,30.0,mensualidad,na,P2026!fila49(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0191,LYAB-PAG-0191,,,2026-03,,60.0,mensualidad,no_mapeado,P2026!fila50(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0192,LYAB-PAG-0192,,,2026-04,,65.0,mensualidad,no_mapeado,P2026!fila50(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0193,LYAB-PAG-0193,alu_LYAB_ALU_089,rep_LYAB_REP_080,2026-05,100.0,100.0,mensualidad,na,P2026!fila50(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0194,LYAB-PAG-0194,alu_LYAB_ALU_120,rep_LYAB_REP_104,2026-03,35.0,35.0,mensualidad,na,P2026!fila51(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0195,LYAB-PAG-0195,alu_LYAB_ALU_120,rep_LYAB_REP_104,2026-04,35.0,35.0,mensualidad,na,P2026!fila51(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0196,LYAB-PAG-0196,alu_LYAB_ALU_055,rep_LYAB_REP_055,2026-03,,35.0,mensualidad,na,P2026!fila52(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0744,LYAB-PAG-0744,alu_LYAB_ALU_129,rep_LYAB_REP_007,2026-05,130.0,65.0,mensualidad,aplicado,P2026!fila52(R),Prorrateo 65/130 confirmado Tati. Origen LYAB-PAG-0197,Luz y Arte Bernal
+pago_LYAB_PAG_0745,LYAB-PAG-0745,alu_LYAB_ALU_130,rep_LYAB_REP_007,2026-05,130.0,65.0,mensualidad,aplicado,P2026!fila52(R),Prorrateo 65/130 confirmado Tati. Origen LYAB-PAG-0197,Luz y Arte Bernal
+pago_LYAB_PAG_0198,LYAB-PAG-0198,alu_LYAB_ALU_081,rep_LYAB_REP_074,2026-03,35.0,35.0,mensualidad,na,P2026!fila53(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0199,LYAB-PAG-0199,alu_LYAB_ALU_081,rep_LYAB_REP_074,2026-04,35.0,35.0,mensualidad,na,P2026!fila53(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0200,LYAB-PAG-0200,alu_LYAB_ALU_037,rep_LYAB_REP_041,2026-03,35.0,35.0,mensualidad,na,P2026!fila54(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0201,LYAB-PAG-0201,alu_LYAB_ALU_037,rep_LYAB_REP_041,2026-04,35.0,35.0,mensualidad,na,P2026!fila54(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0202,LYAB-PAG-0202,alu_LYAB_ALU_023,rep_LYAB_REP_031,2026-03,30.0,30.0,mensualidad,na,P2026!fila55(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0203,LYAB-PAG-0203,alu_LYAB_ALU_023,rep_LYAB_REP_031,2026-04,30.0,30.0,mensualidad,na,P2026!fila55(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0205,LYAB-PAG-0205,alu_LYAB_ALU_104,rep_LYAB_REP_091,2026-03,35.0,35.0,mensualidad,na,P2026!fila56(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0206,LYAB-PAG-0206,alu_LYAB_ALU_042,rep_LYAB_REP_045,2026-05,65.0,35.5,mensualidad,na,P2026!fila56(R),Reasignado tras fusión Gabo->Gabriel Vergara,Luz y Arte Bernal
+pago_LYAB_PAG_0746,LYAB-PAG-0746,alu_LYAB_ALU_071,rep_LYAB_REP_003,2026-03,60.0,30.0,mensualidad,aplicado,P2026!fila57(L),Prorrateo 30/60 confirmado Tati. Origen LYAB-PAG-0207,Luz y Arte Bernal
+pago_LYAB_PAG_0747,LYAB-PAG-0747,alu_LYAB_ALU_009,rep_LYAB_REP_003,2026-03,60.0,30.0,mensualidad,aplicado,P2026!fila57(L),Prorrateo 30/60 confirmado Tati. Origen LYAB-PAG-0207,Luz y Arte Bernal
+pago_LYAB_PAG_0748,LYAB-PAG-0748,alu_LYAB_ALU_071,rep_LYAB_REP_003,2026-04,60.0,15.0,mensualidad,aplicado,P2026!fila57(L),Prorrateo 30/60 confirmado Tati. Origen LYAB-PAG-0208,Luz y Arte Bernal
+pago_LYAB_PAG_0749,LYAB-PAG-0749,alu_LYAB_ALU_009,rep_LYAB_REP_003,2026-04,60.0,15.0,mensualidad,aplicado,P2026!fila57(L),Prorrateo 30/60 confirmado Tati. Origen LYAB-PAG-0208,Luz y Arte Bernal
+pago_LYAB_PAG_0750,LYAB-PAG-0750,alu_LYAB_ALU_071,rep_LYAB_REP_003,2026-05,60.0,30.0,mensualidad,aplicado,P2026!fila57(R),Prorrateo 30/60 confirmado Tati. Origen LYAB-PAG-0209,Luz y Arte Bernal
+pago_LYAB_PAG_0751,LYAB-PAG-0751,alu_LYAB_ALU_009,rep_LYAB_REP_003,2026-05,60.0,30.0,mensualidad,aplicado,P2026!fila57(R),Prorrateo 30/60 confirmado Tati. Origen LYAB-PAG-0209,Luz y Arte Bernal
+pago_LYAB_PAG_0752,LYAB-PAG-0752,alu_LYAB_ALU_071,rep_LYAB_REP_003,2026-06,60.0,30.0,mensualidad,aplicado,P2026!fila57(R),Prorrateo 30/60 confirmado Tati. Origen LYAB-PAG-0210,Luz y Arte Bernal
+pago_LYAB_PAG_0753,LYAB-PAG-0753,alu_LYAB_ALU_009,rep_LYAB_REP_003,2026-06,60.0,30.0,mensualidad,aplicado,P2026!fila57(R),Prorrateo 30/60 confirmado Tati. Origen LYAB-PAG-0210,Luz y Arte Bernal
+pago_LYAB_PAG_0211,LYAB-PAG-0211,alu_LYAB_ALU_022,rep_LYAB_REP_030,2026-03,35.0,35.0,mensualidad,na,P2026!fila58(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0212,LYAB-PAG-0212,alu_LYAB_ALU_022,rep_LYAB_REP_030,2026-04,35.0,35.0,mensualidad,na,P2026!fila58(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0213,LYAB-PAG-0213,alu_LYAB_ALU_022,rep_LYAB_REP_030,2026-06,35.0,35.0,mensualidad,na,P2026!fila58(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0214,LYAB-PAG-0214,alu_LYAB_ALU_011,rep_LYAB_REP_022,2026-03,35.0,35.0,mensualidad,na,P2026!fila59(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0215,LYAB-PAG-0215,alu_LYAB_ALU_011,rep_LYAB_REP_022,2026-04,35.0,35.0,mensualidad,na,P2026!fila59(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0216,LYAB-PAG-0216,alu_LYAB_ALU_011,rep_LYAB_REP_022,2026-05,35.0,35.0,mensualidad,na,P2026!fila59(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0217,LYAB-PAG-0217,alu_LYAB_ALU_079,rep_LYAB_REP_072,2026-04,35.0,35.0,mensualidad,na,P2026!fila60(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0218,LYAB-PAG-0218,alu_LYAB_ALU_010,rep_LYAB_REP_021,2026-04,,155.0,mensualidad,na,P2026!fila61(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0754,LYAB-PAG-0754,alu_LYAB_ALU_066,rep_LYAB_REP_011,2026-05,180.0,67.5,mensualidad,aplicado,P2026!fila61(R),Prorrateo 90/180 confirmado Tati. Origen LYAB-PAG-0219,Luz y Arte Bernal
+pago_LYAB_PAG_0755,LYAB-PAG-0755,alu_LYAB_ALU_094,rep_LYAB_REP_011,2026-05,180.0,67.5,mensualidad,aplicado,P2026!fila61(R),Prorrateo 90/180 confirmado Tati. Origen LYAB-PAG-0219,Luz y Arte Bernal
+pago_LYAB_PAG_0220,LYAB-PAG-0220,alu_LYAB_ALU_088,rep_LYAB_REP_079,2026-04,35.0,35.0,mensualidad,na,P2026!fila62(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0221,LYAB-PAG-0221,alu_LYAB_ALU_088,rep_LYAB_REP_079,2026-05,35.0,35.0,mensualidad,na,P2026!fila62(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0222,LYAB-PAG-0222,alu_LYAB_ALU_018,rep_LYAB_REP_027,2026-04,60.0,60.0,mensualidad,na,P2026!fila63(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0223,LYAB-PAG-0223,alu_LYAB_ALU_018,rep_LYAB_REP_027,2026-05,60.0,60.0,mensualidad,na,P2026!fila63(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0224,LYAB-PAG-0224,alu_LYAB_ALU_065,rep_LYAB_REP_062,2026-04,65.0,48.75,mensualidad,na,P2026!fila64(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0225,LYAB-PAG-0225,alu_LYAB_ALU_065,rep_LYAB_REP_062,2026-05,65.0,65.0,mensualidad,na,P2026!fila64(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0226,LYAB-PAG-0226,alu_LYAB_ALU_106,rep_LYAB_REP_093,2026-04,65.0,40.6,mensualidad,na,P2026!fila65(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0227,LYAB-PAG-0227,alu_LYAB_ALU_106,rep_LYAB_REP_093,2026-05,65.0,65.0,mensualidad,na,P2026!fila65(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0228,LYAB-PAG-0228,alu_LYAB_ALU_001,rep_LYAB_REP_015,2026-04,35.0,35.0,mensualidad,na,P2026!fila66(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0229,LYAB-PAG-0229,alu_LYAB_ALU_001,rep_LYAB_REP_015,2026-05,35.0,35.0,mensualidad,na,P2026!fila66(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0230,LYAB-PAG-0230,alu_LYAB_ALU_117,rep_LYAB_REP_101,2026-04,40.0,40.0,mensualidad,na,P2026!fila67(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0231,LYAB-PAG-0231,alu_LYAB_ALU_117,rep_LYAB_REP_101,2026-05,40.0,40.0,mensualidad,na,P2026!fila67(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0232,LYAB-PAG-0232,alu_LYAB_ALU_028,rep_LYAB_REP_036,2026-05,60.0,60.0,mensualidad,na,P2026!fila68(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0233,LYAB-PAG-0233,alu_LYAB_ALU_073,rep_LYAB_REP_068,2026-05,65.0,65.0,mensualidad,na,P2026!fila69(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0234,LYAB-PAG-0234,alu_LYAB_ALU_113,rep_LYAB_REP_099,2026-04,45.0,45.0,mensualidad,na,P2026!fila70(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0235,LYAB-PAG-0235,alu_LYAB_ALU_113,rep_LYAB_REP_099,2026-05,45.0,45.0,mensualidad,na,P2026!fila70(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0236,LYAB-PAG-0236,alu_LYAB_ALU_113,rep_LYAB_REP_099,2026-06,45.0,45.0,mensualidad,na,P2026!fila70(R),,Luz y Arte Bernal
+pago_LYAB_PAG_0756,LYAB-PAG-0756,alu_LYAB_ALU_086,rep_LYAB_REP_013,2026-05,115.0,60.0,mensualidad,aplicado,P2026!fila71(R),Prorrateo 60/115 confirmado Tati. Origen LYAB-PAG-0237,Luz y Arte Bernal
+pago_LYAB_PAG_0757,LYAB-PAG-0757,alu_LYAB_ALU_110,rep_LYAB_REP_013,2026-05,115.0,55.0,mensualidad,aplicado,P2026!fila71(R),Prorrateo 55/115 confirmado Tati. Origen LYAB-PAG-0237,Luz y Arte Bernal
+pago_LYAB_PAG_0238,LYAB-PAG-0238,,,2026-01,,36.0,mensualidad,no_mapeado,P2026!fila74(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0239,LYAB-PAG-0239,,,2026-02,,42.0,mensualidad,no_mapeado,P2026!fila74(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0240,LYAB-PAG-0240,,,2026-03,,54.0,mensualidad,no_mapeado,P2026!fila74(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0241,LYAB-PAG-0241,,,2026-04,,53.0,mensualidad,no_mapeado,P2026!fila74(L),,Luz y Arte Bernal
+pago_LYAB_PAG_0242,LYAB-PAG-0242,alu_LYAB_ALU_016,rep_LYAB_REP_025,2025-05,,80.0,mensualidad,na,P2025!fila2(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0243,LYAB-PAG-0243,alu_LYAB_ALU_016,rep_LYAB_REP_025,2025-06,,55.0,mensualidad,na,P2025!fila2(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0244,LYAB-PAG-0244,alu_LYAB_ALU_016,rep_LYAB_REP_025,2025-08,,60.0,mensualidad,na,P2025!fila2(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0245,LYAB-PAG-0245,alu_LYAB_ALU_016,rep_LYAB_REP_025,2025-vacacional,,2100.0,vacacional,na,P2025!fila2(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0246,LYAB-PAG-0246,alu_LYAB_ALU_070,rep_LYAB_REP_066,2025-01,,55.0,mensualidad,na,P2025!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0247,LYAB-PAG-0247,alu_LYAB_ALU_070,rep_LYAB_REP_066,2025-02,,50.0,mensualidad,na,P2025!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0248,LYAB-PAG-0248,alu_LYAB_ALU_070,rep_LYAB_REP_066,2025-03,,50.0,mensualidad,na,P2025!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0249,LYAB-PAG-0249,alu_LYAB_ALU_070,rep_LYAB_REP_066,2025-04,,50.0,mensualidad,na,P2025!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0250,LYAB-PAG-0250,alu_LYAB_ALU_070,rep_LYAB_REP_066,2025-05,,50.0,mensualidad,na,P2025!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0251,LYAB-PAG-0251,alu_LYAB_ALU_070,rep_LYAB_REP_066,2025-08,,60.0,mensualidad,na,P2025!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0252,LYAB-PAG-0252,alu_LYAB_ALU_070,rep_LYAB_REP_066,2025-09,,30.0,mensualidad,na,P2025!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0253,LYAB-PAG-0253,alu_LYAB_ALU_070,rep_LYAB_REP_066,2025-10,,30.0,mensualidad,na,P2025!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0254,LYAB-PAG-0254,,rep_LYAB_REP_009,2025-01,,50.0,mensualidad,pendiente,P2025!fila4(-),"PRORRATEO PENDIENTE entre: Isa (nombre pendiente), Juli (nombre pendiente)",Luz y Arte Bernal
+pago_LYAB_PAG_0255,LYAB-PAG-0255,,rep_LYAB_REP_009,2025-02,,50.0,mensualidad,pendiente,P2025!fila4(-),"PRORRATEO PENDIENTE entre: Isa (nombre pendiente), Juli (nombre pendiente)",Luz y Arte Bernal
+pago_LYAB_PAG_0256,LYAB-PAG-0256,,rep_LYAB_REP_009,2025-03,,50.0,mensualidad,pendiente,P2025!fila4(-),"PRORRATEO PENDIENTE entre: Isa (nombre pendiente), Juli (nombre pendiente)",Luz y Arte Bernal
+pago_LYAB_PAG_0257,LYAB-PAG-0257,,rep_LYAB_REP_009,2025-08,,200.0,mensualidad,pendiente,P2025!fila4(-),"PRORRATEO PENDIENTE entre: Isa (nombre pendiente), Juli (nombre pendiente)",Luz y Arte Bernal
+pago_LYAB_PAG_0258,LYAB-PAG-0258,alu_LYAB_ALU_111,rep_LYAB_REP_097,2025-01,,50.0,mensualidad,na,P2025!fila5(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0259,LYAB-PAG-0259,alu_LYAB_ALU_111,rep_LYAB_REP_097,2025-02,,50.0,mensualidad,na,P2025!fila5(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0260,LYAB-PAG-0260,alu_LYAB_ALU_111,rep_LYAB_REP_097,2025-03,,50.0,mensualidad,na,P2025!fila5(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0261,LYAB-PAG-0261,alu_LYAB_ALU_111,rep_LYAB_REP_097,2025-08,,80.0,mensualidad,na,P2025!fila5(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0262,LYAB-PAG-0262,alu_LYAB_ALU_101,rep_LYAB_REP_089,2025-01,,40.0,mensualidad,na,P2025!fila6(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0263,LYAB-PAG-0263,alu_LYAB_ALU_101,rep_LYAB_REP_089,2025-02,,40.0,mensualidad,na,P2025!fila6(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0264,LYAB-PAG-0264,alu_LYAB_ALU_101,rep_LYAB_REP_089,2025-03,,40.0,mensualidad,na,P2025!fila6(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0265,LYAB-PAG-0265,alu_LYAB_ALU_101,rep_LYAB_REP_089,2025-04,,40.0,mensualidad,na,P2025!fila6(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0266,LYAB-PAG-0266,alu_LYAB_ALU_101,rep_LYAB_REP_089,2025-08,,80.0,mensualidad,na,P2025!fila6(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0267,LYAB-PAG-0267,alu_LYAB_ALU_108,rep_LYAB_REP_095,2025-01,,20.0,mensualidad,na,P2025!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0268,LYAB-PAG-0268,alu_LYAB_ALU_108,rep_LYAB_REP_095,2025-02,,20.0,mensualidad,na,P2025!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0269,LYAB-PAG-0269,alu_LYAB_ALU_108,rep_LYAB_REP_095,2025-03,,20.0,mensualidad,na,P2025!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0270,LYAB-PAG-0270,alu_LYAB_ALU_108,rep_LYAB_REP_095,2025-04,,25.0,mensualidad,na,P2025!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0271,LYAB-PAG-0271,alu_LYAB_ALU_108,rep_LYAB_REP_095,2025-08,,55.0,mensualidad,na,P2025!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0272,LYAB-PAG-0272,alu_LYAB_ALU_108,rep_LYAB_REP_095,2025-09,,55.0,mensualidad,na,P2025!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0273,LYAB-PAG-0273,alu_LYAB_ALU_108,rep_LYAB_REP_095,2025-10,,55.0,mensualidad,na,P2025!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0274,LYAB-PAG-0274,alu_LYAB_ALU_108,rep_LYAB_REP_095,2025-11,,55.0,mensualidad,na,P2025!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0275,LYAB-PAG-0275,alu_LYAB_ALU_054,rep_LYAB_REP_054,2025-01,,55.0,mensualidad,na,P2025!fila8(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0276,LYAB-PAG-0276,alu_LYAB_ALU_054,rep_LYAB_REP_054,2025-03,,55.0,mensualidad,na,P2025!fila8(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0277,LYAB-PAG-0277,alu_LYAB_ALU_054,rep_LYAB_REP_054,2025-04,,55.0,mensualidad,na,P2025!fila8(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0278,LYAB-PAG-0278,alu_LYAB_ALU_054,rep_LYAB_REP_054,2025-05,,55.0,mensualidad,na,P2025!fila8(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0279,LYAB-PAG-0279,alu_LYAB_ALU_054,rep_LYAB_REP_054,2025-06,,55.0,mensualidad,na,P2025!fila8(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0280,LYAB-PAG-0280,alu_LYAB_ALU_054,rep_LYAB_REP_054,2025-07,,55.0,mensualidad,na,P2025!fila8(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0281,LYAB-PAG-0281,alu_LYAB_ALU_054,rep_LYAB_REP_054,2025-08,,20.0,mensualidad,na,P2025!fila8(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0282,LYAB-PAG-0282,alu_LYAB_ALU_054,rep_LYAB_REP_054,2025-09,,35.0,mensualidad,na,P2025!fila8(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0283,LYAB-PAG-0283,alu_LYAB_ALU_099,rep_LYAB_REP_087,2025-04,,50.0,mensualidad,na,P2025!fila9(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0284,LYAB-PAG-0284,alu_LYAB_ALU_099,rep_LYAB_REP_087,2025-05,,50.0,mensualidad,na,P2025!fila9(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0285,LYAB-PAG-0285,alu_LYAB_ALU_099,rep_LYAB_REP_087,2025-06,,50.0,mensualidad,na,P2025!fila9(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0286,LYAB-PAG-0286,alu_LYAB_ALU_099,rep_LYAB_REP_087,2025-09,,55.0,mensualidad,na,P2025!fila9(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0287,LYAB-PAG-0287,alu_LYAB_ALU_099,rep_LYAB_REP_087,2025-10,,55.0,mensualidad,na,P2025!fila9(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0288,LYAB-PAG-0288,,rep_LYAB_REP_012,2025-01,110.0,110.0,mensualidad,pendiente,P2025!fila10(-),"PRORRATEO PENDIENTE entre: Lucy Digby, Oli Digby",Luz y Arte Bernal
+pago_LYAB_PAG_0289,LYAB-PAG-0289,,rep_LYAB_REP_012,2025-02,110.0,110.0,mensualidad,pendiente,P2025!fila10(-),"PRORRATEO PENDIENTE entre: Lucy Digby, Oli Digby",Luz y Arte Bernal
+pago_LYAB_PAG_0290,LYAB-PAG-0290,,rep_LYAB_REP_012,2025-03,110.0,110.0,mensualidad,pendiente,P2025!fila10(-),"PRORRATEO PENDIENTE entre: Lucy Digby, Oli Digby",Luz y Arte Bernal
+pago_LYAB_PAG_0291,LYAB-PAG-0291,,rep_LYAB_REP_012,2025-04,110.0,110.0,mensualidad,pendiente,P2025!fila10(-),"PRORRATEO PENDIENTE entre: Lucy Digby, Oli Digby",Luz y Arte Bernal
+pago_LYAB_PAG_0292,LYAB-PAG-0292,,rep_LYAB_REP_012,2025-05,110.0,110.0,mensualidad,pendiente,P2025!fila10(-),"PRORRATEO PENDIENTE entre: Lucy Digby, Oli Digby",Luz y Arte Bernal
+pago_LYAB_PAG_0293,LYAB-PAG-0293,,rep_LYAB_REP_012,2025-08,110.0,110.0,mensualidad,pendiente,P2025!fila10(-),"PRORRATEO PENDIENTE entre: Lucy Digby, Oli Digby",Luz y Arte Bernal
+pago_LYAB_PAG_0294,LYAB-PAG-0294,,rep_LYAB_REP_012,2025-09,110.0,110.0,mensualidad,pendiente,P2025!fila10(-),"PRORRATEO PENDIENTE entre: Lucy Digby, Oli Digby",Luz y Arte Bernal
+pago_LYAB_PAG_0295,LYAB-PAG-0295,,rep_LYAB_REP_012,2025-10,110.0,110.0,mensualidad,pendiente,P2025!fila10(-),"PRORRATEO PENDIENTE entre: Lucy Digby, Oli Digby",Luz y Arte Bernal
+pago_LYAB_PAG_0296,LYAB-PAG-0296,,rep_LYAB_REP_012,2025-11,110.0,110.0,mensualidad,pendiente,P2025!fila10(-),"PRORRATEO PENDIENTE entre: Lucy Digby, Oli Digby",Luz y Arte Bernal
+pago_LYAB_PAG_0297,LYAB-PAG-0297,,rep_LYAB_REP_012,2025-12,110.0,110.0,mensualidad,pendiente,P2025!fila10(-),"PRORRATEO PENDIENTE entre: Lucy Digby, Oli Digby",Luz y Arte Bernal
+pago_LYAB_PAG_0298,LYAB-PAG-0298,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-08,30.0,30.0,mensualidad,na,P2025!fila11(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0299,LYAB-PAG-0299,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-09,30.0,30.0,mensualidad,na,P2025!fila11(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0300,LYAB-PAG-0300,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-10,30.0,30.0,mensualidad,na,P2025!fila11(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0301,LYAB-PAG-0301,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-11,30.0,30.0,mensualidad,na,P2025!fila11(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0302,LYAB-PAG-0302,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-12,30.0,30.0,mensualidad,na,P2025!fila11(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0303,LYAB-PAG-0303,alu_LYAB_ALU_029,rep_LYAB_REP_037,2025-01,55.0,55.0,mensualidad,na,P2025!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0304,LYAB-PAG-0304,alu_LYAB_ALU_029,rep_LYAB_REP_037,2025-02,55.0,55.0,mensualidad,na,P2025!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0305,LYAB-PAG-0305,alu_LYAB_ALU_029,rep_LYAB_REP_037,2025-03,55.0,55.0,mensualidad,na,P2025!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0306,LYAB-PAG-0306,alu_LYAB_ALU_029,rep_LYAB_REP_037,2025-09,55.0,55.0,mensualidad,na,P2025!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0307,LYAB-PAG-0307,alu_LYAB_ALU_029,rep_LYAB_REP_037,2025-10,55.0,55.0,mensualidad,na,P2025!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0308,LYAB-PAG-0308,alu_LYAB_ALU_029,rep_LYAB_REP_037,2025-11,55.0,55.0,mensualidad,na,P2025!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0309,LYAB-PAG-0309,alu_LYAB_ALU_029,rep_LYAB_REP_037,2025-12,55.0,55.0,mensualidad,na,P2025!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0310,LYAB-PAG-0310,alu_LYAB_ALU_051,rep_LYAB_REP_051,2025-01,30.0,90.0,mensualidad,na,P2025!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0311,LYAB-PAG-0311,alu_LYAB_ALU_051,rep_LYAB_REP_051,2025-02,30.0,75.0,mensualidad,na,P2025!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0312,LYAB-PAG-0312,alu_LYAB_ALU_051,rep_LYAB_REP_051,2025-03,30.0,75.0,mensualidad,na,P2025!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0313,LYAB-PAG-0313,alu_LYAB_ALU_051,rep_LYAB_REP_051,2025-04,30.0,75.0,mensualidad,na,P2025!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0314,LYAB-PAG-0314,alu_LYAB_ALU_051,rep_LYAB_REP_051,2025-05,30.0,75.0,mensualidad,na,P2025!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0315,LYAB-PAG-0315,alu_LYAB_ALU_051,rep_LYAB_REP_051,2025-06,30.0,75.0,mensualidad,na,P2025!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0316,LYAB-PAG-0316,alu_LYAB_ALU_051,rep_LYAB_REP_051,2025-07,30.0,75.0,mensualidad,na,P2025!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0317,LYAB-PAG-0317,alu_LYAB_ALU_051,rep_LYAB_REP_051,2025-08,30.0,30.0,mensualidad,na,P2025!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0318,LYAB-PAG-0318,alu_LYAB_ALU_051,rep_LYAB_REP_051,2025-09,30.0,30.0,mensualidad,na,P2025!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0319,LYAB-PAG-0319,alu_LYAB_ALU_051,rep_LYAB_REP_051,2025-10,30.0,30.0,mensualidad,na,P2025!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0320,LYAB-PAG-0320,alu_LYAB_ALU_051,rep_LYAB_REP_051,2025-11,30.0,30.0,mensualidad,na,P2025!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0321,LYAB-PAG-0321,alu_LYAB_ALU_049,rep_LYAB_REP_049,2025-01,,55.0,mensualidad,na,P2025!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0322,LYAB-PAG-0322,alu_LYAB_ALU_049,rep_LYAB_REP_049,2025-02,,55.0,mensualidad,na,P2025!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0323,LYAB-PAG-0323,alu_LYAB_ALU_049,rep_LYAB_REP_049,2025-03,,55.0,mensualidad,na,P2025!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0324,LYAB-PAG-0324,alu_LYAB_ALU_049,rep_LYAB_REP_049,2025-04,,55.0,mensualidad,na,P2025!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0325,LYAB-PAG-0325,alu_LYAB_ALU_049,rep_LYAB_REP_049,2025-05,,55.0,mensualidad,na,P2025!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0326,LYAB-PAG-0326,alu_LYAB_ALU_049,rep_LYAB_REP_049,2025-06,,55.0,mensualidad,na,P2025!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0327,LYAB-PAG-0327,alu_LYAB_ALU_049,rep_LYAB_REP_049,2025-07,,55.0,mensualidad,na,P2025!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0328,LYAB-PAG-0328,alu_LYAB_ALU_049,rep_LYAB_REP_049,2025-08,,60.0,mensualidad,na,P2025!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0329,LYAB-PAG-0329,alu_LYAB_ALU_049,rep_LYAB_REP_049,2025-10,,17.5,mensualidad,na,P2025!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0330,LYAB-PAG-0330,alu_LYAB_ALU_112,rep_LYAB_REP_098,2025-01,,55.0,mensualidad,na,P2025!fila15(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0331,LYAB-PAG-0331,alu_LYAB_ALU_112,rep_LYAB_REP_098,2025-02,,55.0,mensualidad,na,P2025!fila15(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0332,LYAB-PAG-0332,alu_LYAB_ALU_112,rep_LYAB_REP_098,2025-03,,55.0,mensualidad,na,P2025!fila15(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0333,LYAB-PAG-0333,alu_LYAB_ALU_112,rep_LYAB_REP_098,2025-04,,55.0,mensualidad,na,P2025!fila15(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0334,LYAB-PAG-0334,alu_LYAB_ALU_112,rep_LYAB_REP_098,2025-05,,55.0,mensualidad,na,P2025!fila15(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0335,LYAB-PAG-0335,alu_LYAB_ALU_112,rep_LYAB_REP_098,2025-07,,55.0,mensualidad,na,P2025!fila15(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0336,LYAB-PAG-0336,alu_LYAB_ALU_112,rep_LYAB_REP_098,2025-08,,58.0,mensualidad,na,P2025!fila15(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0337,LYAB-PAG-0337,alu_LYAB_ALU_114,rep_LYAB_REP_100,2025-01,50.0,30.0,mensualidad,na,P2025!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0338,LYAB-PAG-0338,alu_LYAB_ALU_114,rep_LYAB_REP_100,2025-02,50.0,25.0,mensualidad,na,P2025!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0339,LYAB-PAG-0339,alu_LYAB_ALU_114,rep_LYAB_REP_100,2025-03,50.0,25.0,mensualidad,na,P2025!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0340,LYAB-PAG-0340,alu_LYAB_ALU_114,rep_LYAB_REP_100,2025-04,50.0,25.0,mensualidad,na,P2025!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0341,LYAB-PAG-0341,alu_LYAB_ALU_114,rep_LYAB_REP_100,2025-08,50.0,50.0,mensualidad,na,P2025!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0342,LYAB-PAG-0342,alu_LYAB_ALU_114,rep_LYAB_REP_100,2025-09,50.0,50.0,mensualidad,na,P2025!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0343,LYAB-PAG-0343,alu_LYAB_ALU_114,rep_LYAB_REP_100,2025-10,50.0,50.0,mensualidad,na,P2025!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0344,LYAB-PAG-0344,alu_LYAB_ALU_114,rep_LYAB_REP_100,2025-11,50.0,50.0,mensualidad,na,P2025!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0345,LYAB-PAG-0345,alu_LYAB_ALU_114,rep_LYAB_REP_100,2025-12,50.0,50.0,mensualidad,na,P2025!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0346,LYAB-PAG-0346,alu_LYAB_ALU_096,rep_LYAB_REP_085,2025-02,90.0,55.0,mensualidad,na,P2025!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0347,LYAB-PAG-0347,alu_LYAB_ALU_096,rep_LYAB_REP_085,2025-03,90.0,30.0,mensualidad,na,P2025!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0348,LYAB-PAG-0348,alu_LYAB_ALU_096,rep_LYAB_REP_085,2025-04,90.0,30.0,mensualidad,na,P2025!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0349,LYAB-PAG-0349,alu_LYAB_ALU_096,rep_LYAB_REP_085,2025-05,90.0,30.0,mensualidad,na,P2025!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0350,LYAB-PAG-0350,alu_LYAB_ALU_096,rep_LYAB_REP_085,2025-06,90.0,30.0,mensualidad,na,P2025!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0351,LYAB-PAG-0351,alu_LYAB_ALU_096,rep_LYAB_REP_085,2025-08,90.0,140.0,mensualidad,na,P2025!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0352,LYAB-PAG-0352,alu_LYAB_ALU_096,rep_LYAB_REP_085,2025-10,90.0,70.0,mensualidad,na,P2025!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0353,LYAB-PAG-0353,alu_LYAB_ALU_096,rep_LYAB_REP_085,2025-11,90.0,50.0,mensualidad,na,P2025!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0354,LYAB-PAG-0354,alu_LYAB_ALU_096,rep_LYAB_REP_085,2025-12,90.0,90.0,mensualidad,na,P2025!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0355,LYAB-PAG-0355,alu_LYAB_ALU_069,rep_LYAB_REP_065,2025-01,50.0,30.0,mensualidad,na,P2025!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0356,LYAB-PAG-0356,alu_LYAB_ALU_069,rep_LYAB_REP_065,2025-02,50.0,30.0,mensualidad,na,P2025!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0357,LYAB-PAG-0357,alu_LYAB_ALU_069,rep_LYAB_REP_065,2025-03,50.0,30.0,mensualidad,na,P2025!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0358,LYAB-PAG-0358,alu_LYAB_ALU_069,rep_LYAB_REP_065,2025-04,50.0,30.0,mensualidad,na,P2025!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0359,LYAB-PAG-0359,alu_LYAB_ALU_069,rep_LYAB_REP_065,2025-05,50.0,30.0,mensualidad,na,P2025!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0360,LYAB-PAG-0360,alu_LYAB_ALU_069,rep_LYAB_REP_065,2025-06,50.0,30.0,mensualidad,na,P2025!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0361,LYAB-PAG-0361,alu_LYAB_ALU_069,rep_LYAB_REP_065,2025-07,50.0,30.0,mensualidad,na,P2025!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0362,LYAB-PAG-0362,alu_LYAB_ALU_069,rep_LYAB_REP_065,2025-09,50.0,55.0,mensualidad,na,P2025!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0363,LYAB-PAG-0363,alu_LYAB_ALU_069,rep_LYAB_REP_065,2025-10,50.0,55.0,mensualidad,na,P2025!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0364,LYAB-PAG-0364,alu_LYAB_ALU_069,rep_LYAB_REP_065,2025-11,50.0,50.0,mensualidad,na,P2025!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0365,LYAB-PAG-0365,alu_LYAB_ALU_069,rep_LYAB_REP_065,2025-12,50.0,50.0,mensualidad,na,P2025!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0366,LYAB-PAG-0366,alu_LYAB_ALU_020,rep_LYAB_REP_028,2025-04,75.0,25.0,mensualidad,na,P2025!fila19(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0367,LYAB-PAG-0367,alu_LYAB_ALU_020,rep_LYAB_REP_028,2025-09,75.0,75.0,mensualidad,na,P2025!fila19(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0368,LYAB-PAG-0368,alu_LYAB_ALU_020,rep_LYAB_REP_028,2025-10,75.0,75.0,mensualidad,na,P2025!fila19(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0369,LYAB-PAG-0369,alu_LYAB_ALU_020,rep_LYAB_REP_028,2025-11,75.0,75.0,mensualidad,na,P2025!fila19(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0370,LYAB-PAG-0370,alu_LYAB_ALU_020,rep_LYAB_REP_028,2025-12,75.0,75.0,mensualidad,na,P2025!fila19(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0674,LYAB-PAG-0674,alu_LYAB_ALU_033,rep_LYAB_REP_001,2025-01,,27.5,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0371,Luz y Arte Bernal
+pago_LYAB_PAG_0675,LYAB-PAG-0675,alu_LYAB_ALU_003,rep_LYAB_REP_001,2025-01,,27.5,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0371,Luz y Arte Bernal
+pago_LYAB_PAG_0676,LYAB-PAG-0676,alu_LYAB_ALU_033,rep_LYAB_REP_001,2025-02,,27.5,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0372,Luz y Arte Bernal
+pago_LYAB_PAG_0677,LYAB-PAG-0677,alu_LYAB_ALU_003,rep_LYAB_REP_001,2025-02,,27.5,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0372,Luz y Arte Bernal
+pago_LYAB_PAG_0678,LYAB-PAG-0678,alu_LYAB_ALU_033,rep_LYAB_REP_001,2025-04,,25.0,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0373,Luz y Arte Bernal
+pago_LYAB_PAG_0679,LYAB-PAG-0679,alu_LYAB_ALU_003,rep_LYAB_REP_001,2025-04,,25.0,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0373,Luz y Arte Bernal
+pago_LYAB_PAG_0680,LYAB-PAG-0680,alu_LYAB_ALU_033,rep_LYAB_REP_001,2025-05,,50.0,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0374,Luz y Arte Bernal
+pago_LYAB_PAG_0681,LYAB-PAG-0681,alu_LYAB_ALU_003,rep_LYAB_REP_001,2025-05,,50.0,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0374,Luz y Arte Bernal
+pago_LYAB_PAG_0682,LYAB-PAG-0682,alu_LYAB_ALU_033,rep_LYAB_REP_001,2025-09,,55.0,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0375,Luz y Arte Bernal
+pago_LYAB_PAG_0683,LYAB-PAG-0683,alu_LYAB_ALU_003,rep_LYAB_REP_001,2025-09,,55.0,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0375,Luz y Arte Bernal
+pago_LYAB_PAG_0684,LYAB-PAG-0684,alu_LYAB_ALU_033,rep_LYAB_REP_001,2025-10,,80.0,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0376,Luz y Arte Bernal
+pago_LYAB_PAG_0685,LYAB-PAG-0685,alu_LYAB_ALU_003,rep_LYAB_REP_001,2025-10,,80.0,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0376,Luz y Arte Bernal
+pago_LYAB_PAG_0686,LYAB-PAG-0686,alu_LYAB_ALU_033,rep_LYAB_REP_001,2025-11,,80.0,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0377,Luz y Arte Bernal
+pago_LYAB_PAG_0687,LYAB-PAG-0687,alu_LYAB_ALU_003,rep_LYAB_REP_001,2025-11,,80.0,mensualidad,aplicado,P2025!fila20(-),Prorrateo aplicado (cuota 50/100) confirmado por Tati 3-jun. Origen: LYAB-PAG-0377,Luz y Arte Bernal
+pago_LYAB_PAG_0378,LYAB-PAG-0378,alu_LYAB_ALU_060,rep_LYAB_REP_059,2025-01,150.0,25.0,mensualidad,na,P2025!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0379,LYAB-PAG-0379,alu_LYAB_ALU_060,rep_LYAB_REP_059,2025-02,150.0,55.0,mensualidad,na,P2025!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0380,LYAB-PAG-0380,alu_LYAB_ALU_060,rep_LYAB_REP_059,2025-03,150.0,55.0,mensualidad,na,P2025!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0381,LYAB-PAG-0381,alu_LYAB_ALU_060,rep_LYAB_REP_059,2025-04,150.0,55.0,mensualidad,na,P2025!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0382,LYAB-PAG-0382,alu_LYAB_ALU_060,rep_LYAB_REP_059,2025-05,150.0,55.0,mensualidad,na,P2025!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0383,LYAB-PAG-0383,alu_LYAB_ALU_060,rep_LYAB_REP_059,2025-06,150.0,55.0,mensualidad,na,P2025!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0384,LYAB-PAG-0384,alu_LYAB_ALU_060,rep_LYAB_REP_059,2025-07,150.0,110.0,mensualidad,na,P2025!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0385,LYAB-PAG-0385,alu_LYAB_ALU_060,rep_LYAB_REP_059,2025-09,150.0,100.0,mensualidad,na,P2025!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0386,LYAB-PAG-0386,alu_LYAB_ALU_060,rep_LYAB_REP_059,2025-10,150.0,100.0,mensualidad,na,P2025!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0387,LYAB-PAG-0387,alu_LYAB_ALU_060,rep_LYAB_REP_059,2025-11,150.0,150.0,mensualidad,na,P2025!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0388,LYAB-PAG-0388,alu_LYAB_ALU_060,rep_LYAB_REP_059,2025-12,150.0,150.0,mensualidad,na,P2025!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0389,LYAB-PAG-0389,alu_LYAB_ALU_002,rep_LYAB_REP_016,2025-01,,55.0,mensualidad,na,P2025!fila22(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0390,LYAB-PAG-0390,alu_LYAB_ALU_002,rep_LYAB_REP_016,2025-02,,55.0,mensualidad,na,P2025!fila22(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0391,LYAB-PAG-0391,alu_LYAB_ALU_002,rep_LYAB_REP_016,2025-03,,100.0,mensualidad,na,P2025!fila22(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0392,LYAB-PAG-0392,alu_LYAB_ALU_064,rep_LYAB_REP_061,2025-01,55.0,75.0,mensualidad,na,P2025!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0393,LYAB-PAG-0393,alu_LYAB_ALU_064,rep_LYAB_REP_061,2025-02,55.0,75.0,mensualidad,na,P2025!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0394,LYAB-PAG-0394,alu_LYAB_ALU_064,rep_LYAB_REP_061,2025-03,55.0,75.0,mensualidad,na,P2025!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0395,LYAB-PAG-0395,alu_LYAB_ALU_064,rep_LYAB_REP_061,2025-04,55.0,75.0,mensualidad,na,P2025!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0396,LYAB-PAG-0396,alu_LYAB_ALU_064,rep_LYAB_REP_061,2025-05,55.0,100.0,mensualidad,na,P2025!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0397,LYAB-PAG-0397,alu_LYAB_ALU_064,rep_LYAB_REP_061,2025-06,55.0,100.0,mensualidad,na,P2025!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0398,LYAB-PAG-0398,alu_LYAB_ALU_064,rep_LYAB_REP_061,2025-07,55.0,100.0,mensualidad,na,P2025!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0399,LYAB-PAG-0399,alu_LYAB_ALU_064,rep_LYAB_REP_061,2025-09,55.0,55.0,mensualidad,na,P2025!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0400,LYAB-PAG-0400,alu_LYAB_ALU_064,rep_LYAB_REP_061,2025-10,55.0,55.0,mensualidad,na,P2025!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0401,LYAB-PAG-0401,alu_LYAB_ALU_064,rep_LYAB_REP_061,2025-11,55.0,55.0,mensualidad,na,P2025!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0402,LYAB-PAG-0402,alu_LYAB_ALU_064,rep_LYAB_REP_061,2025-12,55.0,55.0,mensualidad,na,P2025!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0403,LYAB-PAG-0403,alu_LYAB_ALU_040,rep_LYAB_REP_044,2025-01,,138.0,mensualidad,na,P2025!fila24(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0404,LYAB-PAG-0404,alu_LYAB_ALU_040,rep_LYAB_REP_044,2025-02,,135.0,mensualidad,na,P2025!fila24(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0405,LYAB-PAG-0405,alu_LYAB_ALU_040,rep_LYAB_REP_044,2025-03,,130.0,mensualidad,na,P2025!fila24(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0406,LYAB-PAG-0406,alu_LYAB_ALU_040,rep_LYAB_REP_044,2025-04,,138.0,mensualidad,na,P2025!fila24(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0407,LYAB-PAG-0407,alu_LYAB_ALU_040,rep_LYAB_REP_044,2025-05,,120.0,mensualidad,na,P2025!fila24(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0408,LYAB-PAG-0408,alu_LYAB_ALU_040,rep_LYAB_REP_044,2025-06,,120.0,mensualidad,na,P2025!fila24(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0409,LYAB-PAG-0409,alu_LYAB_ALU_040,rep_LYAB_REP_044,2025-09,,50.0,mensualidad,na,P2025!fila24(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0410,LYAB-PAG-0410,alu_LYAB_ALU_040,rep_LYAB_REP_044,2025-10,,50.0,mensualidad,na,P2025!fila24(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0411,LYAB-PAG-0411,alu_LYAB_ALU_040,rep_LYAB_REP_044,2025-11,,50.0,mensualidad,na,P2025!fila24(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0412,LYAB-PAG-0412,alu_LYAB_ALU_067,rep_LYAB_REP_063,2025-04,35.0,55.0,mensualidad,na,P2025!fila25(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0413,LYAB-PAG-0413,alu_LYAB_ALU_067,rep_LYAB_REP_063,2025-05,35.0,55.0,mensualidad,na,P2025!fila25(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0414,LYAB-PAG-0414,alu_LYAB_ALU_067,rep_LYAB_REP_063,2025-09,35.0,35.0,mensualidad,na,P2025!fila25(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0415,LYAB-PAG-0415,alu_LYAB_ALU_067,rep_LYAB_REP_063,2025-10,35.0,35.0,mensualidad,na,P2025!fila25(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0416,LYAB-PAG-0416,alu_LYAB_ALU_067,rep_LYAB_REP_063,2025-11,35.0,35.0,mensualidad,na,P2025!fila25(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0417,LYAB-PAG-0417,alu_LYAB_ALU_067,rep_LYAB_REP_063,2025-12,35.0,35.0,mensualidad,na,P2025!fila25(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0418,LYAB-PAG-0418,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-01,50.0,55.0,mensualidad,na,P2025!fila26(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0419,LYAB-PAG-0419,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-02,50.0,55.0,mensualidad,na,P2025!fila26(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0420,LYAB-PAG-0420,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-04,50.0,60.0,mensualidad,na,P2025!fila26(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0421,LYAB-PAG-0421,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-05,50.0,60.0,mensualidad,na,P2025!fila26(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0422,LYAB-PAG-0422,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-07,50.0,80.0,mensualidad,na,P2025!fila26(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0423,LYAB-PAG-0423,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-09,50.0,50.0,mensualidad,na,P2025!fila26(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0424,LYAB-PAG-0424,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-10,50.0,50.0,mensualidad,na,P2025!fila26(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0425,LYAB-PAG-0425,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-11,50.0,50.0,mensualidad,na,P2025!fila26(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0426,LYAB-PAG-0426,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-12,50.0,50.0,mensualidad,na,P2025!fila26(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0427,LYAB-PAG-0427,alu_LYAB_ALU_072,rep_LYAB_REP_067,2025-01,60.0,50.0,mensualidad,na,P2025!fila27(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0428,LYAB-PAG-0428,alu_LYAB_ALU_072,rep_LYAB_REP_067,2025-02,60.0,31.25,mensualidad,na,P2025!fila27(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0429,LYAB-PAG-0429,alu_LYAB_ALU_072,rep_LYAB_REP_067,2025-03,60.0,50.0,mensualidad,na,P2025!fila27(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0430,LYAB-PAG-0430,alu_LYAB_ALU_072,rep_LYAB_REP_067,2025-04,60.0,50.0,mensualidad,na,P2025!fila27(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0431,LYAB-PAG-0431,alu_LYAB_ALU_072,rep_LYAB_REP_067,2025-05,60.0,50.0,mensualidad,na,P2025!fila27(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0432,LYAB-PAG-0432,alu_LYAB_ALU_072,rep_LYAB_REP_067,2025-06,60.0,50.0,mensualidad,na,P2025!fila27(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0433,LYAB-PAG-0433,alu_LYAB_ALU_072,rep_LYAB_REP_067,2025-09,60.0,60.0,mensualidad,na,P2025!fila27(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0434,LYAB-PAG-0434,alu_LYAB_ALU_072,rep_LYAB_REP_067,2025-10,60.0,60.0,mensualidad,na,P2025!fila27(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0435,LYAB-PAG-0435,alu_LYAB_ALU_072,rep_LYAB_REP_067,2025-12,60.0,60.0,mensualidad,na,P2025!fila27(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0688,LYAB-PAG-0688,alu_LYAB_ALU_115,rep_LYAB_REP_002,2025-01,83.0,18.07,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0436,Luz y Arte Bernal
+pago_LYAB_PAG_0689,LYAB-PAG-0689,alu_LYAB_ALU_116,rep_LYAB_REP_002,2025-01,83.0,18.07,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0436,Luz y Arte Bernal
+pago_LYAB_PAG_0690,LYAB-PAG-0690,alu_LYAB_ALU_004,rep_LYAB_REP_002,2025-01,83.0,13.86,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0436,Luz y Arte Bernal
+pago_LYAB_PAG_0691,LYAB-PAG-0691,alu_LYAB_ALU_115,rep_LYAB_REP_002,2025-03,83.0,18.07,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0437,Luz y Arte Bernal
+pago_LYAB_PAG_0692,LYAB-PAG-0692,alu_LYAB_ALU_116,rep_LYAB_REP_002,2025-03,83.0,18.07,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0437,Luz y Arte Bernal
+pago_LYAB_PAG_0693,LYAB-PAG-0693,alu_LYAB_ALU_004,rep_LYAB_REP_002,2025-03,83.0,13.86,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0437,Luz y Arte Bernal
+pago_LYAB_PAG_0694,LYAB-PAG-0694,alu_LYAB_ALU_115,rep_LYAB_REP_002,2025-05,83.0,18.07,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0438,Luz y Arte Bernal
+pago_LYAB_PAG_0695,LYAB-PAG-0695,alu_LYAB_ALU_116,rep_LYAB_REP_002,2025-05,83.0,18.07,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0438,Luz y Arte Bernal
+pago_LYAB_PAG_0696,LYAB-PAG-0696,alu_LYAB_ALU_004,rep_LYAB_REP_002,2025-05,83.0,13.86,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0438,Luz y Arte Bernal
+pago_LYAB_PAG_0697,LYAB-PAG-0697,alu_LYAB_ALU_115,rep_LYAB_REP_002,2025-09,83.0,30.0,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0439,Luz y Arte Bernal
+pago_LYAB_PAG_0698,LYAB-PAG-0698,alu_LYAB_ALU_116,rep_LYAB_REP_002,2025-09,83.0,30.0,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0439,Luz y Arte Bernal
+pago_LYAB_PAG_0699,LYAB-PAG-0699,alu_LYAB_ALU_004,rep_LYAB_REP_002,2025-09,83.0,23.0,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0439,Luz y Arte Bernal
+pago_LYAB_PAG_0700,LYAB-PAG-0700,alu_LYAB_ALU_115,rep_LYAB_REP_002,2025-10,83.0,30.0,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0440,Luz y Arte Bernal
+pago_LYAB_PAG_0701,LYAB-PAG-0701,alu_LYAB_ALU_116,rep_LYAB_REP_002,2025-10,83.0,30.0,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0440,Luz y Arte Bernal
+pago_LYAB_PAG_0702,LYAB-PAG-0702,alu_LYAB_ALU_004,rep_LYAB_REP_002,2025-10,83.0,23.0,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0440,Luz y Arte Bernal
+pago_LYAB_PAG_0703,LYAB-PAG-0703,alu_LYAB_ALU_115,rep_LYAB_REP_002,2025-11,83.0,30.0,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0441,Luz y Arte Bernal
+pago_LYAB_PAG_0704,LYAB-PAG-0704,alu_LYAB_ALU_116,rep_LYAB_REP_002,2025-11,83.0,30.0,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0441,Luz y Arte Bernal
+pago_LYAB_PAG_0705,LYAB-PAG-0705,alu_LYAB_ALU_004,rep_LYAB_REP_002,2025-11,83.0,23.0,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0441,Luz y Arte Bernal
+pago_LYAB_PAG_0706,LYAB-PAG-0706,alu_LYAB_ALU_115,rep_LYAB_REP_002,2025-12,83.0,30.0,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0442,Luz y Arte Bernal
+pago_LYAB_PAG_0707,LYAB-PAG-0707,alu_LYAB_ALU_116,rep_LYAB_REP_002,2025-12,83.0,30.0,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0442,Luz y Arte Bernal
+pago_LYAB_PAG_0708,LYAB-PAG-0708,alu_LYAB_ALU_004,rep_LYAB_REP_002,2025-12,83.0,23.0,mensualidad,aplicado,P2025!fila28(-),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0442,Luz y Arte Bernal
+pago_LYAB_PAG_0709,LYAB-PAG-0709,alu_LYAB_ALU_102,rep_LYAB_REP_014,2025-01,70.0,25.0,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0443,Luz y Arte Bernal
+pago_LYAB_PAG_0710,LYAB-PAG-0710,alu_LYAB_ALU_091,rep_LYAB_REP_014,2025-01,70.0,25.0,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0443,Luz y Arte Bernal
+pago_LYAB_PAG_0711,LYAB-PAG-0711,alu_LYAB_ALU_102,rep_LYAB_REP_014,2025-02,70.0,25.0,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0444,Luz y Arte Bernal
+pago_LYAB_PAG_0712,LYAB-PAG-0712,alu_LYAB_ALU_091,rep_LYAB_REP_014,2025-02,70.0,25.0,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0444,Luz y Arte Bernal
+pago_LYAB_PAG_0713,LYAB-PAG-0713,alu_LYAB_ALU_102,rep_LYAB_REP_014,2025-03,70.0,22.5,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0445,Luz y Arte Bernal
+pago_LYAB_PAG_0714,LYAB-PAG-0714,alu_LYAB_ALU_091,rep_LYAB_REP_014,2025-03,70.0,22.5,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0445,Luz y Arte Bernal
+pago_LYAB_PAG_0715,LYAB-PAG-0715,alu_LYAB_ALU_102,rep_LYAB_REP_014,2025-04,70.0,22.5,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0446,Luz y Arte Bernal
+pago_LYAB_PAG_0716,LYAB-PAG-0716,alu_LYAB_ALU_091,rep_LYAB_REP_014,2025-04,70.0,22.5,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0446,Luz y Arte Bernal
+pago_LYAB_PAG_0717,LYAB-PAG-0717,alu_LYAB_ALU_102,rep_LYAB_REP_014,2025-05,70.0,22.5,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0447,Luz y Arte Bernal
+pago_LYAB_PAG_0718,LYAB-PAG-0718,alu_LYAB_ALU_091,rep_LYAB_REP_014,2025-05,70.0,22.5,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0447,Luz y Arte Bernal
+pago_LYAB_PAG_0719,LYAB-PAG-0719,alu_LYAB_ALU_102,rep_LYAB_REP_014,2025-06,70.0,22.5,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0448,Luz y Arte Bernal
+pago_LYAB_PAG_0720,LYAB-PAG-0720,alu_LYAB_ALU_091,rep_LYAB_REP_014,2025-06,70.0,22.5,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0448,Luz y Arte Bernal
+pago_LYAB_PAG_0721,LYAB-PAG-0721,alu_LYAB_ALU_102,rep_LYAB_REP_014,2025-09,70.0,35.0,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0449,Luz y Arte Bernal
+pago_LYAB_PAG_0722,LYAB-PAG-0722,alu_LYAB_ALU_091,rep_LYAB_REP_014,2025-09,70.0,35.0,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0449,Luz y Arte Bernal
+pago_LYAB_PAG_0723,LYAB-PAG-0723,alu_LYAB_ALU_102,rep_LYAB_REP_014,2025-10,70.0,35.0,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0450,Luz y Arte Bernal
+pago_LYAB_PAG_0724,LYAB-PAG-0724,alu_LYAB_ALU_091,rep_LYAB_REP_014,2025-10,70.0,35.0,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0450,Luz y Arte Bernal
+pago_LYAB_PAG_0725,LYAB-PAG-0725,alu_LYAB_ALU_102,rep_LYAB_REP_014,2025-11,70.0,35.0,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0451,Luz y Arte Bernal
+pago_LYAB_PAG_0726,LYAB-PAG-0726,alu_LYAB_ALU_091,rep_LYAB_REP_014,2025-11,70.0,35.0,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0451,Luz y Arte Bernal
+pago_LYAB_PAG_0727,LYAB-PAG-0727,alu_LYAB_ALU_102,rep_LYAB_REP_014,2025-12,70.0,8.75,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0452,Luz y Arte Bernal
+pago_LYAB_PAG_0728,LYAB-PAG-0728,alu_LYAB_ALU_091,rep_LYAB_REP_014,2025-12,70.0,8.75,mensualidad,aplicado,P2025!fila29(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0452,Luz y Arte Bernal
+pago_LYAB_PAG_0453,LYAB-PAG-0453,alu_LYAB_ALU_024,rep_LYAB_REP_032,2025-01,,55.0,mensualidad,na,P2025!fila30(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0454,LYAB-PAG-0454,alu_LYAB_ALU_024,rep_LYAB_REP_032,2025-03,,55.0,mensualidad,na,P2025!fila30(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0455,LYAB-PAG-0455,alu_LYAB_ALU_024,rep_LYAB_REP_032,2025-04,,55.0,mensualidad,na,P2025!fila30(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0456,LYAB-PAG-0456,alu_LYAB_ALU_024,rep_LYAB_REP_032,2025-05,,55.0,mensualidad,na,P2025!fila30(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0457,LYAB-PAG-0457,alu_LYAB_ALU_024,rep_LYAB_REP_032,2025-06,,55.0,mensualidad,na,P2025!fila30(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0458,LYAB-PAG-0458,alu_LYAB_ALU_024,rep_LYAB_REP_032,2025-09,,35.0,mensualidad,na,P2025!fila30(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0459,LYAB-PAG-0459,alu_LYAB_ALU_109,rep_LYAB_REP_096,2025-02,60.0,50.0,mensualidad,na,P2025!fila31(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0460,LYAB-PAG-0460,alu_LYAB_ALU_109,rep_LYAB_REP_096,2025-04,60.0,70.0,mensualidad,na,P2025!fila31(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0461,LYAB-PAG-0461,alu_LYAB_ALU_109,rep_LYAB_REP_096,2025-05,60.0,70.0,mensualidad,na,P2025!fila31(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0462,LYAB-PAG-0462,alu_LYAB_ALU_109,rep_LYAB_REP_096,2025-09,60.0,60.0,mensualidad,na,P2025!fila31(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0463,LYAB-PAG-0463,alu_LYAB_ALU_109,rep_LYAB_REP_096,2025-10,60.0,60.0,mensualidad,na,P2025!fila31(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0464,LYAB-PAG-0464,alu_LYAB_ALU_109,rep_LYAB_REP_096,2025-11,60.0,60.0,mensualidad,na,P2025!fila31(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0465,LYAB-PAG-0465,alu_LYAB_ALU_109,rep_LYAB_REP_096,2025-12,60.0,60.0,mensualidad,na,P2025!fila31(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0466,LYAB-PAG-0466,alu_LYAB_ALU_062,rep_LYAB_REP_060,2025-01,,55.0,mensualidad,na,P2025!fila32(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0467,LYAB-PAG-0467,alu_LYAB_ALU_062,rep_LYAB_REP_060,2025-02,,55.0,mensualidad,na,P2025!fila32(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0468,LYAB-PAG-0468,alu_LYAB_ALU_062,rep_LYAB_REP_060,2025-03,,55.0,mensualidad,na,P2025!fila32(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0469,LYAB-PAG-0469,alu_LYAB_ALU_062,rep_LYAB_REP_060,2025-04,,55.0,mensualidad,na,P2025!fila32(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0470,LYAB-PAG-0470,alu_LYAB_ALU_062,rep_LYAB_REP_060,2025-05,,57.0,mensualidad,na,P2025!fila32(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0471,LYAB-PAG-0471,alu_LYAB_ALU_062,rep_LYAB_REP_060,2025-06,,57.0,mensualidad,na,P2025!fila32(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0472,LYAB-PAG-0472,alu_LYAB_ALU_062,rep_LYAB_REP_060,2025-10,,60.0,mensualidad,na,P2025!fila32(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0473,LYAB-PAG-0473,alu_LYAB_ALU_113,rep_LYAB_REP_099,2025-02,45.0,50.0,mensualidad,na,P2025!fila33(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0474,LYAB-PAG-0474,alu_LYAB_ALU_113,rep_LYAB_REP_099,2025-03,45.0,50.0,mensualidad,na,P2025!fila33(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0475,LYAB-PAG-0475,alu_LYAB_ALU_113,rep_LYAB_REP_099,2025-10,45.0,45.0,mensualidad,na,P2025!fila33(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0476,LYAB-PAG-0476,alu_LYAB_ALU_113,rep_LYAB_REP_099,2025-11,45.0,45.0,mensualidad,na,P2025!fila33(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0477,LYAB-PAG-0477,alu_LYAB_ALU_007,rep_LYAB_REP_019,2025-06,35.0,100.0,mensualidad,na,P2025!fila34(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0478,LYAB-PAG-0478,alu_LYAB_ALU_007,rep_LYAB_REP_019,2025-11,35.0,35.0,mensualidad,na,P2025!fila34(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0479,LYAB-PAG-0479,alu_LYAB_ALU_005,rep_LYAB_REP_017,2025-01,100.0,55.0,mensualidad,na,P2025!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0480,LYAB-PAG-0480,alu_LYAB_ALU_005,rep_LYAB_REP_017,2025-02,100.0,55.0,mensualidad,na,P2025!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0481,LYAB-PAG-0481,alu_LYAB_ALU_005,rep_LYAB_REP_017,2025-03,100.0,55.0,mensualidad,na,P2025!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0482,LYAB-PAG-0482,alu_LYAB_ALU_005,rep_LYAB_REP_017,2025-04,100.0,55.0,mensualidad,na,P2025!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0483,LYAB-PAG-0483,alu_LYAB_ALU_005,rep_LYAB_REP_017,2025-05,100.0,55.0,mensualidad,na,P2025!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0484,LYAB-PAG-0484,alu_LYAB_ALU_005,rep_LYAB_REP_017,2025-06,100.0,55.0,mensualidad,na,P2025!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0485,LYAB-PAG-0485,alu_LYAB_ALU_005,rep_LYAB_REP_017,2025-07,100.0,55.0,mensualidad,na,P2025!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0486,LYAB-PAG-0486,alu_LYAB_ALU_005,rep_LYAB_REP_017,2025-10,100.0,100.0,mensualidad,na,P2025!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0487,LYAB-PAG-0487,alu_LYAB_ALU_005,rep_LYAB_REP_017,2025-11,100.0,100.0,mensualidad,na,P2025!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0488,LYAB-PAG-0488,alu_LYAB_ALU_005,rep_LYAB_REP_017,2025-12,100.0,100.0,mensualidad,na,P2025!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0489,LYAB-PAG-0489,alu_LYAB_ALU_039,rep_LYAB_REP_043,2025-02,50.0,55.0,mensualidad,na,P2025!fila36(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0490,LYAB-PAG-0490,alu_LYAB_ALU_039,rep_LYAB_REP_043,2025-03,50.0,55.0,mensualidad,na,P2025!fila36(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0491,LYAB-PAG-0491,alu_LYAB_ALU_039,rep_LYAB_REP_043,2025-04,50.0,55.0,mensualidad,na,P2025!fila36(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0492,LYAB-PAG-0492,alu_LYAB_ALU_039,rep_LYAB_REP_043,2025-06,50.0,55.0,mensualidad,na,P2025!fila36(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0493,LYAB-PAG-0493,alu_LYAB_ALU_039,rep_LYAB_REP_043,2025-11,50.0,50.0,mensualidad,na,P2025!fila36(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0494,LYAB-PAG-0494,alu_LYAB_ALU_039,rep_LYAB_REP_043,2025-12,50.0,80.0,mensualidad,na,P2025!fila36(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0495,LYAB-PAG-0495,,rep_LYAB_REP_008,2025-05,100.0,60.0,mensualidad,pendiente,P2025!fila37(-),"PRORRATEO PENDIENTE entre: Eline, Jenny",Luz y Arte Bernal
+pago_LYAB_PAG_0496,LYAB-PAG-0496,,rep_LYAB_REP_008,2025-11,100.0,100.0,mensualidad,pendiente,P2025!fila37(-),"PRORRATEO PENDIENTE entre: Eline, Jenny",Luz y Arte Bernal
+pago_LYAB_PAG_0497,LYAB-PAG-0497,,rep_LYAB_REP_008,2025-12,100.0,50.0,mensualidad,pendiente,P2025!fila37(-),"PRORRATEO PENDIENTE entre: Eline, Jenny",Luz y Arte Bernal
+pago_LYAB_PAG_0498,LYAB-PAG-0498,,rep_LYAB_REP_010,2025-01,,140.0,mensualidad,pendiente,P2025!fila38(-),"PRORRATEO PENDIENTE entre: Juan Ignacio, Marti (nombre pendiente)",Luz y Arte Bernal
+pago_LYAB_PAG_0499,LYAB-PAG-0499,,rep_LYAB_REP_010,2025-03,,140.0,mensualidad,pendiente,P2025!fila38(-),"PRORRATEO PENDIENTE entre: Juan Ignacio, Marti (nombre pendiente)",Luz y Arte Bernal
+pago_LYAB_PAG_0500,LYAB-PAG-0500,,rep_LYAB_REP_010,2025-04,,140.0,mensualidad,pendiente,P2025!fila38(-),"PRORRATEO PENDIENTE entre: Juan Ignacio, Marti (nombre pendiente)",Luz y Arte Bernal
+pago_LYAB_PAG_0501,LYAB-PAG-0501,,rep_LYAB_REP_010,2025-05,,140.0,mensualidad,pendiente,P2025!fila38(-),"PRORRATEO PENDIENTE entre: Juan Ignacio, Marti (nombre pendiente)",Luz y Arte Bernal
+pago_LYAB_PAG_0502,LYAB-PAG-0502,,rep_LYAB_REP_005,2025-11,,110.0,mensualidad,pendiente,P2025!fila39(-),"PRORRATEO PENDIENTE entre: Anto Jiménez, Emi Jiménez",Luz y Arte Bernal
+pago_LYAB_PAG_0503,LYAB-PAG-0503,,rep_LYAB_REP_005,2025-12,,30.0,mensualidad,pendiente,P2025!fila39(-),"PRORRATEO PENDIENTE entre: Anto Jiménez, Emi Jiménez",Luz y Arte Bernal
+pago_LYAB_PAG_0729,LYAB-PAG-0729,alu_LYAB_ALU_012,rep_LYAB_REP_004,2025-12,120.0,60.0,mensualidad,aplicado,P2025!fila40(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0504,Luz y Arte Bernal
+pago_LYAB_PAG_0730,LYAB-PAG-0730,alu_LYAB_ALU_075,rep_LYAB_REP_004,2025-12,120.0,60.0,mensualidad,aplicado,P2025!fila40(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0504,Luz y Arte Bernal
+pago_LYAB_PAG_0505,LYAB-PAG-0505,alu_LYAB_ALU_119,rep_LYAB_REP_103,2025-12,60.0,60.0,mensualidad,na,P2025!fila41(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0506,LYAB-PAG-0506,alu_LYAB_ALU_121,rep_LYAB_REP_105,2025-12,35.0,35.0,mensualidad,na,P2025!fila42(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0507,LYAB-PAG-0507,alu_LYAB_ALU_092,rep_LYAB_REP_082,2025-11,35.0,35.0,mensualidad,na,P2025!fila43(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0508,LYAB-PAG-0508,alu_LYAB_ALU_092,rep_LYAB_REP_082,2025-12,35.0,65.0,mensualidad,na,P2025!fila43(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0509,LYAB-PAG-0509,alu_LYAB_ALU_021,rep_LYAB_REP_029,2025-11,,35.0,mensualidad,na,P2025!fila44(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0510,LYAB-PAG-0510,alu_LYAB_ALU_080,rep_LYAB_REP_073,2025-12,,30.0,mensualidad,na,P2025!fila45(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0511,LYAB-PAG-0511,alu_LYAB_ALU_034,rep_LYAB_REP_038,2024-09,50.0,75.0,mensualidad,na,P2024!fila2(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0512,LYAB-PAG-0512,alu_LYAB_ALU_034,rep_LYAB_REP_038,2024-12,50.0,75.0,mensualidad,na,P2024!fila2(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0513,LYAB-PAG-0513,alu_LYAB_ALU_025,rep_LYAB_REP_033,2024-09,50.0,55.0,mensualidad,na,P2024!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0514,LYAB-PAG-0514,alu_LYAB_ALU_025,rep_LYAB_REP_033,2024-10,50.0,50.0,mensualidad,na,P2024!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0515,LYAB-PAG-0515,alu_LYAB_ALU_025,rep_LYAB_REP_033,2024-11,50.0,50.0,mensualidad,na,P2024!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0516,LYAB-PAG-0516,alu_LYAB_ALU_025,rep_LYAB_REP_033,2024-12,50.0,50.0,mensualidad,na,P2024!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0517,LYAB-PAG-0517,alu_LYAB_ALU_103,rep_LYAB_REP_090,2024-09,50.0,50.0,mensualidad,na,P2024!fila4(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0518,LYAB-PAG-0518,alu_LYAB_ALU_103,rep_LYAB_REP_090,2024-10,50.0,50.0,mensualidad,na,P2024!fila4(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0519,LYAB-PAG-0519,alu_LYAB_ALU_103,rep_LYAB_REP_090,2024-11,50.0,50.0,mensualidad,na,P2024!fila4(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0520,LYAB-PAG-0520,alu_LYAB_ALU_103,rep_LYAB_REP_090,2024-12,50.0,50.0,mensualidad,na,P2024!fila4(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0521,LYAB-PAG-0521,alu_LYAB_ALU_118,rep_LYAB_REP_102,2024-09,50.0,50.0,mensualidad,na,P2024!fila5(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0522,LYAB-PAG-0522,alu_LYAB_ALU_118,rep_LYAB_REP_102,2024-10,50.0,50.0,mensualidad,na,P2024!fila5(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0523,LYAB-PAG-0523,alu_LYAB_ALU_118,rep_LYAB_REP_102,2024-11,50.0,50.0,mensualidad,na,P2024!fila5(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0524,LYAB-PAG-0524,alu_LYAB_ALU_118,rep_LYAB_REP_102,2024-12,50.0,50.0,mensualidad,na,P2024!fila5(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0525,LYAB-PAG-0525,alu_LYAB_ALU_074,rep_LYAB_REP_069,2024-09,45.0,60.0,mensualidad,na,P2024!fila6(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0526,LYAB-PAG-0526,alu_LYAB_ALU_074,rep_LYAB_REP_069,2024-10,45.0,20.0,mensualidad,na,P2024!fila6(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0527,LYAB-PAG-0527,alu_LYAB_ALU_074,rep_LYAB_REP_069,2024-11,45.0,60.0,mensualidad,na,P2024!fila6(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0528,LYAB-PAG-0528,alu_LYAB_ALU_074,rep_LYAB_REP_069,2024-12,45.0,45.0,mensualidad,na,P2024!fila6(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0529,LYAB-PAG-0529,alu_LYAB_ALU_046,rep_LYAB_REP_048,2024-09,,20.0,mensualidad,na,P2024!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0530,LYAB-PAG-0530,alu_LYAB_ALU_046,rep_LYAB_REP_048,2024-10,,5.0,mensualidad,na,P2024!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0531,LYAB-PAG-0531,alu_LYAB_ALU_046,rep_LYAB_REP_048,2024-11,,50.0,mensualidad,na,P2024!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0532,LYAB-PAG-0532,alu_LYAB_ALU_064,rep_LYAB_REP_061,2024-09,55.0,55.0,mensualidad,na,P2024!fila8(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0533,LYAB-PAG-0533,alu_LYAB_ALU_064,rep_LYAB_REP_061,2024-10,55.0,50.0,mensualidad,na,P2024!fila8(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0534,LYAB-PAG-0534,alu_LYAB_ALU_064,rep_LYAB_REP_061,2024-11,55.0,55.0,mensualidad,na,P2024!fila8(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0535,LYAB-PAG-0535,alu_LYAB_ALU_027,rep_LYAB_REP_035,2024-09,45.0,85.0,mensualidad,na,P2024!fila9(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0536,LYAB-PAG-0536,alu_LYAB_ALU_027,rep_LYAB_REP_035,2024-11,45.0,45.0,mensualidad,na,P2024!fila9(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0537,LYAB-PAG-0537,alu_LYAB_ALU_027,rep_LYAB_REP_035,2024-12,45.0,85.0,mensualidad,na,P2024!fila9(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0731,LYAB-PAG-0731,alu_LYAB_ALU_115,rep_LYAB_REP_002,2024-09,110.0,39.76,mensualidad,aplicado,P2024!fila10(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0538,Luz y Arte Bernal
+pago_LYAB_PAG_0732,LYAB-PAG-0732,alu_LYAB_ALU_116,rep_LYAB_REP_002,2024-09,110.0,39.76,mensualidad,aplicado,P2024!fila10(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0538,Luz y Arte Bernal
+pago_LYAB_PAG_0733,LYAB-PAG-0733,alu_LYAB_ALU_004,rep_LYAB_REP_002,2024-09,110.0,30.48,mensualidad,aplicado,P2024!fila10(-),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0538,Luz y Arte Bernal
+pago_LYAB_PAG_0734,LYAB-PAG-0734,alu_LYAB_ALU_115,rep_LYAB_REP_002,2024-11,110.0,39.76,mensualidad,aplicado,P2024!fila10(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0539,Luz y Arte Bernal
+pago_LYAB_PAG_0735,LYAB-PAG-0735,alu_LYAB_ALU_116,rep_LYAB_REP_002,2024-11,110.0,39.76,mensualidad,aplicado,P2024!fila10(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0539,Luz y Arte Bernal
+pago_LYAB_PAG_0736,LYAB-PAG-0736,alu_LYAB_ALU_004,rep_LYAB_REP_002,2024-11,110.0,30.48,mensualidad,aplicado,P2024!fila10(-),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0539,Luz y Arte Bernal
+pago_LYAB_PAG_0737,LYAB-PAG-0737,alu_LYAB_ALU_115,rep_LYAB_REP_002,2024-12,110.0,39.76,mensualidad,aplicado,P2024!fila10(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0540,Luz y Arte Bernal
+pago_LYAB_PAG_0738,LYAB-PAG-0738,alu_LYAB_ALU_116,rep_LYAB_REP_002,2024-12,110.0,39.76,mensualidad,aplicado,P2024!fila10(-),Prorrateo aplicado (cuota 30/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0540,Luz y Arte Bernal
+pago_LYAB_PAG_0739,LYAB-PAG-0739,alu_LYAB_ALU_004,rep_LYAB_REP_002,2024-12,110.0,30.48,mensualidad,aplicado,P2024!fila10(-),Prorrateo aplicado (cuota 23/83) confirmado por Tati 3-jun. Origen: LYAB-PAG-0540,Luz y Arte Bernal
+pago_LYAB_PAG_0541,LYAB-PAG-0541,,,2024-09,,55.0,mensualidad,no_mapeado,P2024!fila11(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0542,LYAB-PAG-0542,,,2024-10,,55.0,mensualidad,no_mapeado,P2024!fila11(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0543,LYAB-PAG-0543,,,2024-11,,50.0,mensualidad,no_mapeado,P2024!fila11(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0544,LYAB-PAG-0544,,,2024-12,,55.0,mensualidad,no_mapeado,P2024!fila11(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0545,LYAB-PAG-0545,alu_LYAB_ALU_020,rep_LYAB_REP_028,2024-09,75.0,75.0,mensualidad,na,P2024!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0546,LYAB-PAG-0546,alu_LYAB_ALU_020,rep_LYAB_REP_028,2024-10,75.0,75.0,mensualidad,na,P2024!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0547,LYAB-PAG-0547,alu_LYAB_ALU_020,rep_LYAB_REP_028,2024-11,75.0,75.0,mensualidad,na,P2024!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0548,LYAB-PAG-0548,alu_LYAB_ALU_020,rep_LYAB_REP_028,2024-12,75.0,75.0,mensualidad,na,P2024!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0549,LYAB-PAG-0549,alu_LYAB_ALU_029,rep_LYAB_REP_037,2024-09,55.0,55.0,mensualidad,na,P2024!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0550,LYAB-PAG-0550,alu_LYAB_ALU_029,rep_LYAB_REP_037,2024-10,55.0,55.0,mensualidad,na,P2024!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0551,LYAB-PAG-0551,alu_LYAB_ALU_029,rep_LYAB_REP_037,2024-11,55.0,55.0,mensualidad,na,P2024!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0552,LYAB-PAG-0552,alu_LYAB_ALU_029,rep_LYAB_REP_037,2024-12,55.0,55.0,mensualidad,na,P2024!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0553,LYAB-PAG-0553,alu_LYAB_ALU_099,rep_LYAB_REP_087,2024-09,55.0,55.0,mensualidad,na,P2024!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0554,LYAB-PAG-0554,alu_LYAB_ALU_099,rep_LYAB_REP_087,2024-11,55.0,55.0,mensualidad,na,P2024!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0555,LYAB-PAG-0555,alu_LYAB_ALU_099,rep_LYAB_REP_087,2024-12,55.0,55.0,mensualidad,na,P2024!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0556,LYAB-PAG-0556,,,2024-09,,55.0,mensualidad,no_mapeado,P2024!fila15(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0557,LYAB-PAG-0557,,,2024-12,,50.0,mensualidad,no_mapeado,P2024!fila15(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0558,LYAB-PAG-0558,alu_LYAB_ALU_051,rep_LYAB_REP_051,2024-09,55.0,55.0,mensualidad,na,P2024!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0559,LYAB-PAG-0559,alu_LYAB_ALU_051,rep_LYAB_REP_051,2024-10,55.0,55.0,mensualidad,na,P2024!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0560,LYAB-PAG-0560,alu_LYAB_ALU_051,rep_LYAB_REP_051,2024-12,55.0,55.0,mensualidad,na,P2024!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0561,LYAB-PAG-0561,alu_LYAB_ALU_026,rep_LYAB_REP_034,2024-09,30.0,30.0,mensualidad,na,P2024!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0562,LYAB-PAG-0562,alu_LYAB_ALU_026,rep_LYAB_REP_034,2024-10,30.0,30.0,mensualidad,na,P2024!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0563,LYAB-PAG-0563,alu_LYAB_ALU_026,rep_LYAB_REP_034,2024-11,30.0,30.0,mensualidad,na,P2024!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0564,LYAB-PAG-0564,alu_LYAB_ALU_026,rep_LYAB_REP_034,2024-12,30.0,30.0,mensualidad,na,P2024!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0565,LYAB-PAG-0565,alu_LYAB_ALU_059,rep_LYAB_REP_058,2024-09,25.0,25.0,mensualidad,na,P2024!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0566,LYAB-PAG-0566,alu_LYAB_ALU_059,rep_LYAB_REP_058,2024-11,25.0,25.0,mensualidad,na,P2024!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0567,LYAB-PAG-0567,alu_LYAB_ALU_059,rep_LYAB_REP_058,2024-12,25.0,25.0,mensualidad,na,P2024!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0568,LYAB-PAG-0568,,,2024-11,,100.0,mensualidad,no_mapeado,P2024!fila19(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0569,LYAB-PAG-0569,,,2024-12,,50.0,mensualidad,no_mapeado,P2024!fila19(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0570,LYAB-PAG-0570,alu_LYAB_ALU_077,rep_LYAB_REP_012,2024-09,55.0,55.0,mensualidad,na,P2024!fila20(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0571,LYAB-PAG-0571,alu_LYAB_ALU_077,rep_LYAB_REP_012,2024-11,55.0,55.0,mensualidad,na,P2024!fila20(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0572,LYAB-PAG-0572,alu_LYAB_ALU_077,rep_LYAB_REP_012,2024-12,55.0,55.0,mensualidad,na,P2024!fila20(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0573,LYAB-PAG-0573,alu_LYAB_ALU_078,rep_LYAB_REP_071,2024-10,55.0,55.0,mensualidad,na,P2024!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0574,LYAB-PAG-0574,alu_LYAB_ALU_078,rep_LYAB_REP_071,2024-12,55.0,55.0,mensualidad,na,P2024!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0575,LYAB-PAG-0575,alu_LYAB_ALU_058,rep_LYAB_REP_057,2024-11,,20.0,mensualidad,na,P2024!fila22(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0576,LYAB-PAG-0576,alu_LYAB_ALU_058,rep_LYAB_REP_057,2024-12,,55.0,mensualidad,na,P2024!fila22(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0577,LYAB-PAG-0577,alu_LYAB_ALU_060,rep_LYAB_REP_059,2024-09,75.0,55.0,mensualidad,na,P2024!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0578,LYAB-PAG-0578,alu_LYAB_ALU_060,rep_LYAB_REP_059,2024-10,75.0,75.0,mensualidad,na,P2024!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0579,LYAB-PAG-0579,,rep_LYAB_REP_006,2024-09,150.0,150.0,mensualidad,pendiente,P2024!fila24(-),"PRORRATEO PENDIENTE entre: Ary, Gabi, Isa",Luz y Arte Bernal
+pago_LYAB_PAG_0580,LYAB-PAG-0580,,rep_LYAB_REP_006,2024-10,150.0,150.0,mensualidad,pendiente,P2024!fila24(-),"PRORRATEO PENDIENTE entre: Ary, Gabi, Isa",Luz y Arte Bernal
+pago_LYAB_PAG_0581,LYAB-PAG-0581,,rep_LYAB_REP_006,2024-11,150.0,150.0,mensualidad,pendiente,P2024!fila24(-),"PRORRATEO PENDIENTE entre: Ary, Gabi, Isa",Luz y Arte Bernal
+pago_LYAB_PAG_0582,LYAB-PAG-0582,,rep_LYAB_REP_006,2024-12,150.0,125.0,mensualidad,pendiente,P2024!fila24(-),"PRORRATEO PENDIENTE entre: Ary, Gabi, Isa",Luz y Arte Bernal
+pago_LYAB_PAG_0583,LYAB-PAG-0583,alu_LYAB_ALU_015,rep_LYAB_REP_024,2024-09,30.0,30.0,mensualidad,na,P2024!fila25(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0584,LYAB-PAG-0584,alu_LYAB_ALU_015,rep_LYAB_REP_024,2024-10,30.0,30.0,mensualidad,na,P2024!fila25(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0585,LYAB-PAG-0585,alu_LYAB_ALU_085,rep_LYAB_REP_078,2024-10,55.0,55.0,mensualidad,na,P2024!fila26(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0586,LYAB-PAG-0586,alu_LYAB_ALU_085,rep_LYAB_REP_078,2024-11,55.0,55.0,mensualidad,na,P2024!fila26(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0587,LYAB-PAG-0587,alu_LYAB_ALU_085,rep_LYAB_REP_078,2024-12,55.0,50.0,mensualidad,na,P2024!fila26(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0588,LYAB-PAG-0588,alu_LYAB_ALU_085,rep_LYAB_REP_078,2024-10,55.0,55.0,mensualidad,na,P2024!fila27(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0589,LYAB-PAG-0589,alu_LYAB_ALU_085,rep_LYAB_REP_078,2024-11,55.0,55.0,mensualidad,na,P2024!fila27(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0590,LYAB-PAG-0590,alu_LYAB_ALU_069,rep_LYAB_REP_065,2024-09,50.0,50.0,mensualidad,na,P2024!fila28(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0591,LYAB-PAG-0591,alu_LYAB_ALU_069,rep_LYAB_REP_065,2024-10,50.0,50.0,mensualidad,na,P2024!fila28(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0592,LYAB-PAG-0592,alu_LYAB_ALU_069,rep_LYAB_REP_065,2024-12,50.0,50.0,mensualidad,na,P2024!fila28(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0593,LYAB-PAG-0593,alu_LYAB_ALU_039,rep_LYAB_REP_043,2024-10,,50.0,mensualidad,na,P2024!fila29(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0594,LYAB-PAG-0594,alu_LYAB_ALU_040,rep_LYAB_REP_044,2024-12,50.0,55.0,mensualidad,na,P2024!fila30(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0595,LYAB-PAG-0595,,,2024-10,,55.0,mensualidad,no_mapeado,P2024!fila31(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0596,LYAB-PAG-0596,,,2024-09,,110.0,mensualidad,no_mapeado,P2024!fila32(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0597,LYAB-PAG-0597,alu_LYAB_ALU_108,rep_LYAB_REP_095,2024-12,57.0,57.0,mensualidad,na,P2024!fila33(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0598,LYAB-PAG-0598,alu_LYAB_ALU_108,rep_LYAB_REP_095,2024-10,55.0,55.0,mensualidad,na,P2024!fila34(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0599,LYAB-PAG-0599,alu_LYAB_ALU_108,rep_LYAB_REP_095,2024-11,55.0,55.0,mensualidad,na,P2024!fila34(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0600,LYAB-PAG-0600,alu_LYAB_ALU_096,rep_LYAB_REP_085,2024-10,140.0,116.0,mensualidad,na,P2024!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0601,LYAB-PAG-0601,alu_LYAB_ALU_096,rep_LYAB_REP_085,2024-11,140.0,140.0,mensualidad,na,P2024!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0602,LYAB-PAG-0602,alu_LYAB_ALU_096,rep_LYAB_REP_085,2024-12,140.0,140.0,mensualidad,na,P2024!fila35(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0603,LYAB-PAG-0603,alu_LYAB_ALU_039,rep_LYAB_REP_043,2025-vacacional,,220.0,vacacional,na,VAC!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0604,LYAB-PAG-0604,alu_LYAB_ALU_040,rep_LYAB_REP_044,2025-vacacional,,150.0,vacacional,na,VAC!fila4(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0605,LYAB-PAG-0605,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-vacacional,,200.0,vacacional,na,VAC!fila6(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0606,LYAB-PAG-0606,alu_LYAB_ALU_084,rep_LYAB_REP_077,2025-vacacional,,200.0,vacacional,na,VAC!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0607,LYAB-PAG-0607,alu_LYAB_ALU_045,rep_LYAB_REP_047,2025-vacacional,,150.0,vacacional,na,VAC!fila8(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0608,LYAB-PAG-0608,alu_LYAB_ALU_090,rep_LYAB_REP_081,2025-vacacional,,150.0,vacacional,na,VAC!fila9(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0609,LYAB-PAG-0609,alu_LYAB_ALU_044,rep_LYAB_REP_046,2025-vacacional,,150.0,vacacional,na,VAC!fila10(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0610,LYAB-PAG-0610,alu_LYAB_ALU_044,rep_LYAB_REP_046,2025-vacacional,,150.0,vacacional,na,VAC!fila11(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0611,LYAB-PAG-0611,alu_LYAB_ALU_093,rep_LYAB_REP_083,2025-vacacional,,200.0,vacacional,na,VAC!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0612,LYAB-PAG-0612,alu_LYAB_ALU_100,rep_LYAB_REP_088,2025-vacacional,,220.0,vacacional,na,VAC!fila14(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0613,LYAB-PAG-0613,alu_LYAB_ALU_050,rep_LYAB_REP_050,2025-vacacional,,150.0,vacacional,na,VAC!fila15(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0614,LYAB-PAG-0614,alu_LYAB_ALU_105,rep_LYAB_REP_092,2025-vacacional,,150.0,vacacional,na,VAC!fila16(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0615,LYAB-PAG-0615,alu_LYAB_ALU_049,rep_LYAB_REP_049,2025-vacacional,,150.0,vacacional,na,VAC!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0616,LYAB-PAG-0616,alu_LYAB_ALU_036,rep_LYAB_REP_040,2025-vacacional,,150.0,vacacional,na,VAC!fila18(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0617,LYAB-PAG-0617,alu_LYAB_ALU_025,rep_LYAB_REP_033,2025-evento,,5.0,evento,na,ENT!fila2(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0618,LYAB-PAG-0618,alu_LYAB_ALU_072,rep_LYAB_REP_067,2025-evento,,8.0,evento,na,ENT!fila3(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0619,LYAB-PAG-0619,alu_LYAB_ALU_115,rep_LYAB_REP_002,2025-evento,,4.0,evento,na,ENT!fila4(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0620,LYAB-PAG-0620,alu_LYAB_ALU_107,rep_LYAB_REP_094,2025-evento,,2.0,evento,na,ENT!fila5(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0621,LYAB-PAG-0621,alu_LYAB_ALU_039,rep_LYAB_REP_043,2025-evento,,1.0,evento,na,ENT!fila6(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0622,LYAB-PAG-0622,alu_LYAB_ALU_020,rep_LYAB_REP_028,2025-evento,,3.0,evento,na,ENT!fila7(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0623,LYAB-PAG-0623,alu_LYAB_ALU_064,rep_LYAB_REP_061,2025-evento,,5.0,evento,na,ENT!fila12(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0624,LYAB-PAG-0624,alu_LYAB_ALU_069,rep_LYAB_REP_065,2025-evento,,4.0,evento,na,ENT!fila13(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0625,LYAB-PAG-0625,alu_LYAB_ALU_060,rep_LYAB_REP_059,2025-evento,,3.0,evento,na,ENT!fila17(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0740,LYAB-PAG-0740,alu_LYAB_ALU_102,rep_LYAB_REP_014,2025-evento,,0.5,evento,aplicado,ENT!fila18(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0626,Luz y Arte Bernal
+pago_LYAB_PAG_0741,LYAB-PAG-0741,alu_LYAB_ALU_091,rep_LYAB_REP_014,2025-evento,,0.5,evento,aplicado,ENT!fila18(-),Prorrateo aplicado (cuota 35/70) confirmado por Tati 3-jun. Origen: LYAB-PAG-0626,Luz y Arte Bernal
+pago_LYAB_PAG_0627,LYAB-PAG-0627,alu_LYAB_ALU_005,rep_LYAB_REP_017,2025-evento,,1.0,evento,na,ENT!fila19(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0628,LYAB-PAG-0628,alu_LYAB_ALU_109,rep_LYAB_REP_096,2025-evento,,3.0,evento,na,ENT!fila20(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0629,LYAB-PAG-0629,alu_LYAB_ALU_040,rep_LYAB_REP_044,2025-evento,,2.0,evento,na,ENT!fila21(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0630,LYAB-PAG-0630,alu_LYAB_ALU_026,rep_LYAB_REP_034,2025-evento,,2.0,evento,na,ENT!fila22(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0631,LYAB-PAG-0631,alu_LYAB_ALU_029,rep_LYAB_REP_037,2025-evento,,9.0,evento,na,ENT!fila23(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0632,LYAB-PAG-0632,alu_LYAB_ALU_051,rep_LYAB_REP_051,2025-evento,,2.0,evento,na,ENT!fila24(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0633,LYAB-PAG-0633,alu_LYAB_ALU_021,rep_LYAB_REP_029,2025-evento,,2.0,evento,na,ENT!fila25(-),,Luz y Arte Bernal
+pago_LYAB_PAG_0634,LYAB-PAG-0634,alu_LYAB_ALU_092,rep_LYAB_REP_082,2025-evento,,1.0,evento,na,ENT!fila27(-),,Luz y Arte Bernal
